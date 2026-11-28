@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**758 open right now · updated 2026-11-28.** The list below shows the 300 newest. Jobs come from
+**762 open right now · updated 2026-11-28.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -186,7 +186,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Aretum** | [Junior Web Developer/Engineer - Contingent](https://jobseveryhour.com/job/junior-web-developer-engineer-contingent-aretum/) | McLean, Virginia, United States · Remote | $75K - $100K | 2026-11-13 |
 | **Book of the Month** | [Associate Product Engineer](https://jobseveryhour.com/job/associate-product-engineer-book-of-the-month/) | New York, NY | $90K - $110K | 2026-11-13 |
 | **Boeing** | [Associate Test Operations Integration Engineer](https://jobseveryhour.com/job/associate-test-operations-integration-engineer-boeing/) | USA - Berkeley, MO | $83K - $113K | 2026-11-13 |
-| **Boeing Subsidiaries** | [Associate Test Operations Integration Engineer](https://jobseveryhour.com/job/associate-test-operations-integration-engineer-boeing-subsidiaries/) | USA - Berkeley, MO | $83K - $113K | 2026-11-13 |
 | **o9 Solutions** | [Associate Solution Architect](https://jobseveryhour.com/job/associate-solution-architect-o9-solutions/) | London, UK | — | 2026-11-13 |
 | **BlackRock** | [Associate, Capital Market Data Services](https://jobseveryhour.com/job/associate-capital-market-data-services-blackrock/) | Wilmington, DE | $102K - $118K | 2026-11-13 |
 | **General Dynamics Mission Systems** | [Platform Services Software Engineer – Entry Level sign-on & referral bonus](https://jobseveryhour.com/job/platform-services-software-engineer-entry-level-sign-on-refe-general-dynamics-mission-systems/) | Scottsdale, AZ, US · Remote | — | 2026-11-12 |
@@ -232,6 +231,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **The Gund** | [Entry Level CNC Programmer Operator I](https://jobseveryhour.com/job/entry-level-cnc-programmer-operator-i-the-gund/) | Amsterdam, NY, USA | $25 - $33 an hour | 2026-11-10 |
 | **Paystand** | [Junior Fullstack Engineer](https://jobseveryhour.com/job/junior-fullstack-engineer-paystand/) | Ciudad de México | — | 2026-11-09 |
 | **Exadel** | [Associate Database Administrator (SQL Server, Oracle)](https://jobseveryhour.com/job/associate-database-administrator-sql-server-oracle-exadel/) | São Paulo, Brazil | — | 2026-11-09 |
+| **Axon** | [Junior Android Developer](https://jobseveryhour.com/job/software-engineer-i-axon/) | Romania-Bucharest Office; Romania-Timisoara Office | — | 2026-11-09 |
 | **Braiins** | [Scientific software engineer (junior Rust)](https://jobseveryhour.com/job/rust-developer-for-braiins-os-braiins/) | Braiins | — | 2026-11-09 |
 | **Nominal** | [Graduate Software Engineer/Mission Dev Engineer - London](https://jobseveryhour.com/job/graduate-software-engineer-mission-dev-engineer-london-nominal/) | London, United Kingdom | £86K - £120K | 2026-11-09 |
 | **Electrum Software** | [2027 Software Developer Graduate Programme](https://jobseveryhour.com/job/2027-software-developer-graduate-programme-electrum-software/) | Cape Town, Western Cape, South Africa | — | 2026-11-09 |
@@ -271,7 +271,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Myriad360** | [Junior AI and Automation Engineer](https://jobseveryhour.com/job/junior-ai-and-automation-engineer-myriad360/) | Remote - United States | $85K | 2026-11-04 |
 | **Volaris** | [Junior Software Developer](https://jobseveryhour.com/job/junior-software-developer-volaris/) | Remote, Ireland | — | 2026-11-04 |
 | **Boeing** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-boeing-3/) | USA - Hazelwood, MO | $82K - $105K | 2026-11-04 |
-| **Boeing Subsidiaries** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-boeing-subsidiaries-3/) | USA - Hazelwood, MO | $82K - $105K | 2026-11-04 |
 | **Global Draw** | [Associate QA Engineer, Software](https://jobseveryhour.com/job/associate-qa-engineer-software-global-draw/) | Bangalore, India | — | 2026-11-04 |
 | **BAE Systems OneArc** | [Junior Content QA Analyst - Military training simulation (PRG)](https://jobseveryhour.com/job/junior-content-qa-analyst-military-training-simulation-prg-bae-systems-onearc/) | Prague, Karlín, Czech Republic | — | 2026-11-04 |
 | **Concord Hospital** | [RN, Telemetry, Nights 7 pm - 7 am, New Night Rate, New Grads Welcome](https://jobseveryhour.com/job/rn-telemetry-nights-7-pm-7-am-new-night-rate-new-grads-welco-concord-hospital/) | Laconia, New Hampshire; Franklin, New Hampshire | — | 2026-11-04 |
@@ -310,6 +309,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **The Bison** | [Open Source Analyst, Junior](https://jobseveryhour.com/job/open-source-analyst-junior-the-bison/) | Quantico, VA, USA | $60K - $75K | 2026-10-30 |
 | **NorthwoodSpace** | [Software Engineer - Early Career (Platform)](https://jobseveryhour.com/job/software-engineer-early-career-platform-northwoodspace/) | Torrance, CA | $123K - $140K | 2026-10-29 |
 | **Akselos** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-akselos/) | Ho Chi Minh City, Vietnam, Viet Nam | — | 2026-10-29 |
+| **Julius Baer** | [Junior Frontend Engineer 100% (f/m/d)](https://jobseveryhour.com/job/junior-frontend-engineer-100-f-m-d-julius-baer/) | Madrid | — | 2026-10-29 |
 
 ## More
 
