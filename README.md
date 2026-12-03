@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**786 open right now · updated 2026-12-02.** The list below shows the 300 newest. Jobs come from
+**743 open right now · updated 2026-12-03.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,11 +10,22 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Orange** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-orange/) | Gurgaon, IN | — | 2026-12-02 |
+| **General Dynamics Mission Systems** | [Software Engineer – Entry Level](https://jobseveryhour.com/job/software-engineer-entry-level-general-dynamics-mission-systems-5/) | Huntsville, AL, US | $86K | 2026-12-02 |
+| **Riverside Research Institute** | [Jr Software Engineer](https://jobseveryhour.com/job/jr-software-engineer-riverside-research-institute/) | Beavercreek, OH, US | $75K - $95K | 2026-12-02 |
+| **Devsinc** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-devsinc-3/) | Lahore, Punjab, Pakistan | — | 2026-12-02 |
+| **Allwyn UK** | [Associate Security Architect](https://jobseveryhour.com/job/associate-security-architect-allwyn-uk/) | Warrington, England, United Kingdom | — | 2026-12-02 |
+| **Verkada** | [Embedded Software Engineer - University Graduate 2027](https://jobseveryhour.com/job/embedded-software-engineer-university-graduate-2027-verkada/) | San Mateo, CA United States | $120K - $140K | 2026-12-01 |
+| **TOPPAN Security** | [Junior Solution QA Engineer](https://jobseveryhour.com/job/junior-solution-qa-engineer-toppan-security/) | Basingstoke, United Kingdom | — | 2026-12-01 |
 | **Sparksoft Corporation** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-sparksoft-corporation/) | Columbia, Maryland - Hybrid | $60K - $65K | 2026-12-01 |
 | **DXC Technology** | [Associate Manager Software Engineering](https://jobseveryhour.com/job/associate-manager-software-engineering-dxc-technology-4/) | AUS - NSW - MACQUARIE PARK | — | 2026-12-01 |
+| **Alten México** | [3201 Full Stack Software Engineer Jr/mid](https://jobseveryhour.com/job/3201-full-stack-software-engineer-jr-mid-alten-m-xico/) | Santiago de Querétaro, Querétaro, Mexico | — | 2026-12-01 |
 | **Analog Devices** | [Associate Engineer, Product Engineering (Mfg.)](https://jobseveryhour.com/job/associate-engineer-product-engineering-mfg-analog-devices-13/) | Philippines, Cavite (jp) | — | 2026-12-01 |
 | **Analog Devices** | [Associate Engineer, Product Engineering (Mfg.)](https://jobseveryhour.com/job/associate-engineer-product-engineering-mfg-analog-devices-14/) | Philippines, Cavite (jp) | — | 2026-12-01 |
+| **Origami Risk** | [Associate Software Development Engineer in Test I](https://jobseveryhour.com/job/associate-software-development-engineer-in-test-i-origami-risk/) | Santo Domingo, DO | — | 2026-12-01 |
 | **KLA** | [Associate Test Engineer (SWIFT/Altair)](https://jobseveryhour.com/job/associate-test-engineer-swift-altair-kla/) | Singapore, Singapore | — | 2026-12-01 |
+| **Neara** | [Graduate Software Engineer](https://jobseveryhour.com/job/graduate-software-engineer-neara/) | Sydney | — | 2026-11-30 |
+| **Litify** | [Associate Technical Architect (AI Agents)](https://jobseveryhour.com/job/associate-technical-architect-ai-agents-litify/) | Anywhere, USA | $95K - $115K | 2026-11-30 |
 | **Beparallel** | [Software Engineer, AI Systems (early career)](https://jobseveryhour.com/job/software-engineer-ai-systems-early-career-beparallel/) | Paris | — | 2026-11-30 |
 | **General Dynamics Mission Systems** | [Software Engineer – Junior Level for Cross Domain Solutions](https://jobseveryhour.com/job/software-engineer-junior-level-for-cross-domain-solutions-general-dynamics-mission-systems/) | Dedham, MA, US | $90K | 2026-11-30 |
 | **Visa** | [Associate Software Engineer, PWD](https://jobseveryhour.com/job/associate-software-engineer-pwd-visa/) | BR - Remote - Brazil | — | 2026-11-30 |
@@ -27,17 +38,17 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **DXC Technology** | [Associate Manager ERP Package Applications](https://jobseveryhour.com/job/associate-manager-erp-package-applications-dxc-technology-4/) | IND - AP - HYDERABAD | — | 2026-11-30 |
 | **Akselos** | [Junior Application Engineer](https://jobseveryhour.com/job/junior-application-engineer-akselos-2/) | Ho Chi Minh City, Vietnam, Viet Nam | — | 2026-11-30 |
 | **Maincode** | [Graduate Software Engineer (Sydney)](https://jobseveryhour.com/job/graduate-software-engineer-sydney-maincode/) | Sydney | — | 2026-11-29 |
+| **Rivet** | [Software Engineer, XR Team (New Grads)](https://jobseveryhour.com/job/software-engineer-xr-team-rivet/) | Bellevue, WA | — | 2026-11-29 |
 | **DXC Technology** | [Associate Manage ERP Package Applications](https://jobseveryhour.com/job/associate-manage-erp-package-applications-dxc-technology/) | JPN - TOKYO | — | 2026-11-29 |
-| **Cleveland Clinic** | [New Grad RN Resident - Med Surg, Telemetry and Clinical Decision Units](https://jobseveryhour.com/job/new-grad-rn-resident-med-surg-telemetry-and-clinical-decisio-cleveland-clinic/) | Martin Health North | — | 2026-11-29 |
 | **Analog Devices** | [Associate Engineer, Product Engineering (Mfg.)](https://jobseveryhour.com/job/associate-engineer-product-engineering-mfg-analog-devices-15/) | Philippines, Cavite (jp) | — | 2026-11-28 |
 | **IONOS EN** | [Junior Java Developer within Customer Processes Development team (hybrid)](https://jobseveryhour.com/job/junior-java-developer-within-customer-processes-development-ionos-en/) | Calea Floreasca 246c, 014476 Bucharest | — | 2026-11-27 |
-| **American Systems** | [Flight Instrumentation and Systems Integration Engineer, Jr. - NASA](https://jobseveryhour.com/job/flight-instrumentation-and-systems-integration-engineer-jr-n-american-systems/) | Edwards, CA, US | $70K | 2026-11-27 |
 | **HireHawk** | [Associate Software Engineer (Remote), United States](https://jobseveryhour.com/job/associate-software-engineer-remote-united-states-hirehawk/) | Portland, Oregon, United States · Remote | $90K - $110K | 2026-11-27 |
 | **66degrees** | [Associate Cloud Architect](https://jobseveryhour.com/job/associate-cloud-architect-66degrees/) | Bengaluru, Pune | — | 2026-11-26 |
 | **DXC Technology** | [Associate Manager Software Engineering](https://jobseveryhour.com/job/associate-manager-software-engineering-dxc-technology-3/) | IND - TN - CHENNAI | — | 2026-11-26 |
 | **Orion Digital** | [Junior Full Stack AI Engineer](https://jobseveryhour.com/job/junior-full-stack-ai-engineer-orion-digital/) | Remote | CA$65K - CA$85K | 2026-11-26 |
 | **Sysco** | [Associate Software Architect](https://jobseveryhour.com/job/associate-software-architect-sysco/) | Sysco LABS - Sri Lanka | — | 2026-11-26 |
 | **DXC Technology** | [Associate Manager ERP](https://jobseveryhour.com/job/associate-manager-erp-dxc-technology/) | CHN - HONG KONG | — | 2026-11-26 |
+| **Manulife** | [Associate Platform Engineer](https://jobseveryhour.com/job/associate-platform-engineer-manulife/) | Waterloo, Ontario; Toronto, Ontario | CA$70K - CA$116K | 2026-11-26 |
 | **Parallel** | [Early Career Software Engineer, Developer Experience](https://jobseveryhour.com/job/early-career-software-engineer-developer-experience-parallel/) | San Francisco | $150K - $300K | 2026-11-25 |
 | **Vestwell** | [Associate, Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-vestwell/) | New York, NY / Austin, TX / King of Prussia, PA / Scottsdale, AZ | $95K - $110K | 2026-11-25 |
 | **Freetrade** | [Junior iOS Engineer](https://jobseveryhour.com/job/junior-ios-engineer-freetrade/) | London | £40K - £50K | 2026-11-25 |
@@ -57,7 +68,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Swarmaero** | [Software Engineer, Real-Time Systems (Early Career)](https://jobseveryhour.com/job/software-engineer-real-time-systems-early-career-swarmaero/) | San Francisco | $170K - $220K | 2026-11-24 |
 | **Almedia** | [Junior Engineer (Typescript / Python / DevOps / AI / Data)](https://jobseveryhour.com/job/junior-engineer-typescript-python-devops-ai-data-almedia/) | Berlin | €65K - €85K | 2026-11-24 |
 | **Patrianna** | [Associate Engineering Manager (Payments)](https://jobseveryhour.com/job/associate-engineering-manager-payments-patrianna/) | Ukraine · Remote | — | 2026-11-24 |
-| **Statista** | [Junior Software Developer - Python & Web Applications (m/f/d)](https://jobseveryhour.com/job/junior-software-developer-python-web-applications-m-f-d-statista/) | Hamburg or Berlin | — | 2026-11-24 |
 | **Box** | [Junior Customer Success Developer (Front-end)](https://jobseveryhour.com/job/customer-success-developer-front-end-box/) | Warsaw, Poland | — | 2026-11-24 |
 | **Boeing Subsidiaries** | [Associate Software Engineer–Developer](https://jobseveryhour.com/job/associate-software-engineer-developer-boeing-subsidiaries-2/) | USA - El Segundo, CA | $106K - $144K | 2026-11-24 |
 | **Boeing** | [Associate Software Engineer–Developer](https://jobseveryhour.com/job/associate-software-engineer-developer-boeing-2/) | USA - El Segundo, CA | $106K - $144K | 2026-11-24 |
@@ -85,13 +95,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **RTX** | [Associate Engineer - C/C++/Python](https://jobseveryhour.com/job/associate-engineer-c-c-python-rtx/) | IN-KA-BENGALURU-NORTHGATE ~ Sy No 2/2 Venkatala Village ~ SY NO 2/2 VENKATALA VILLAGE, Yelahanka Hobli | — | 2026-11-23 |
 | **Northern Trust** | [Associate Specialist, Data Analytics, Advanced Microsoft Excel (incl. VBA), Microsoft Access and SQL skills, Power BI, Power Apps / Power Automate](https://jobseveryhour.com/job/associate-specialist-data-analytics-advanced-microsoft-excel-northern-trust/) | Bangalore, India | — | 2026-11-23 |
 | **Fidelity Investments** | [Associate, Quant - Systematic Trading Platform](https://jobseveryhour.com/job/manager-quant-systematic-trading-platform-fidelity-investments/) | Boston, MA | $80K - $120K | 2026-11-23 |
-| **Cleveland Clinic** | [New Grad RN Resident – Med/Surg & Telemetry Unit](https://jobseveryhour.com/job/new-grad-rn-resident-med-surg-telemetry-unit-cleveland-clinic/) | Marymount Hospital | — | 2026-11-23 |
-| **Cleveland Clinic** | [New Grad RN Resident – Med/Surg & Telemetry Unit](https://jobseveryhour.com/job/new-grad-rn-resident-med-surg-telemetry-unit-cleveland-clinic-2/) | Marymount Hospital | — | 2026-11-23 |
-| **Cleveland Clinic** | [New Grad RN Resident – Stroke/Telemetry](https://jobseveryhour.com/job/new-grad-rn-resident-stroke-telemetry-cleveland-clinic/) | South Pointe Hospital | — | 2026-11-23 |
-| **Cleveland Clinic** | [New Grad RN Resident – Stroke/Telemetry](https://jobseveryhour.com/job/new-grad-rn-resident-stroke-telemetry-cleveland-clinic-2/) | South Pointe Hospital | — | 2026-11-23 |
-| **Cleveland Clinic** | [New Grad RN Resident – Stroke/Telemetry](https://jobseveryhour.com/job/new-grad-rn-resident-stroke-telemetry-cleveland-clinic-3/) | South Pointe Hospital | — | 2026-11-23 |
-| **Cleveland Clinic** | [New Grad RN Resident – Telemetry Unit](https://jobseveryhour.com/job/new-grad-rn-resident-telemetry-unit-cleveland-clinic/) | Euclid Hospital | — | 2026-11-23 |
-| **Cleveland Clinic** | [New Grad RN Resident – Telemetry Unit](https://jobseveryhour.com/job/new-grad-rn-resident-telemetry-unit-cleveland-clinic-2/) | Euclid Hospital | — | 2026-11-23 |
 | **Calyx Containers** | [Junior Software Developer – Print & Packaging](https://jobseveryhour.com/job/junior-software-developer-print-packaging-calyx-containers/) | West Valley City, UT | — | 2026-11-22 |
 | **Storyteller** | [Junior Web Developer](https://jobseveryhour.com/job/junior-web-developer-storyteller/) | Remote | — |  |
 | **Storyteller** | [Junior Web Developer](https://jobseveryhour.com/job/junior-web-developer-storyteller-2/) | Remote | — |  |
@@ -127,7 +130,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Accenture** | [Edinburgh Software Engineering Graduate Programme 2027 - 2028](https://jobseveryhour.com/job/edinburgh-software-engineering-graduate-programme-2027-2028-accenture/) | Edinburgh, United Kingdom | £36K |  |
 | **Accenture** | [Glasgow Software Engineering Graduate Programme 2027 - 2028](https://jobseveryhour.com/job/glasgow-software-engineering-graduate-programme-2027-2028-accenture/) | Glasgow, United Kingdom | £36K |  |
 | **Accenture** | [Bristol Software Engineering Graduate Programme 2027 - 2028](https://jobseveryhour.com/job/bristol-software-engineering-graduate-programme-2027-2028-accenture/) | Bristol, United Kingdom | £36K |  |
-| **Accenture** | [Birmingham Software Engineering Graduate Programme 2027 - 2028](https://jobseveryhour.com/job/birmingham-software-engineering-graduate-programme-2027-2028-accenture/) | Birmingham, United Kingdom | £36K |  |
 | **Accenture** | [Newcastle Software Engineering Graduate Programme 2027 - 2028](https://jobseveryhour.com/job/newcastle-software-engineering-graduate-programme-2027-2028-accenture/) | Newcastle, United Kingdom | £36K |  |
 | **Boeing Subsidiaries** | [Entry-Level Software Engineer–Test & Verification](https://jobseveryhour.com/job/entry-level-software-engineer-test-verification-boeing-subsidiaries/) | USA - Tinker AFB, OK | $66K - $90K | 2026-11-20 |
 | **DXC Technology** | [Associate Manager Software Engineering (Project management)](https://jobseveryhour.com/job/associate-manager-software-engineering-project-management-dxc-technology/) | IND - KA - BANGALORE | — | 2026-11-20 |
@@ -189,7 +191,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Peraton** | [Entry-level Software Engineer - TS/SCI w Poly](https://jobseveryhour.com/job/entry-level-software-engineer-ts-sci-w-poly-peraton/) | Fort Meade, MD, US | $66K - $106K | 2026-11-16 |
 | **Tighe & Bond** | [Entry Level Staff Engineer - Site Civil Design - Summer 2027](https://jobseveryhour.com/job/entry-level-staff-engineer-site-civil-design-summer-2027-tighe-bond/) | Rhinebeck, NY, US · Remote | — | 2026-11-16 |
 | **Tighe & Bond** | [Entry Level Staff Engineer - Geotechnical](https://jobseveryhour.com/job/entry-level-staff-engineer-geotechnical-tighe-bond/) | Westfield, MA, US · Remote | — | 2026-11-16 |
-| **Tighe & Bond** | [Entry Level Staff Engineer - Traffic Design - Summer 2027](https://jobseveryhour.com/job/entry-level-staff-engineer-traffic-design-summer-2027-tighe-bond/) | Shelton, CT, US · Remote | — | 2026-11-16 |
 | **Ciena** | [Embedded Software Engineer - New Grad](https://jobseveryhour.com/job/embedded-software-engineer-new-grad-ciena/) | Ottawa | CA$72K - CA$115K | 2026-11-16 |
 | **NCR Atleos** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-ncr-atleos/) | DUNDEE, GBR | £28K - £30K | 2026-11-16 |
 | **Cox Enterprises** | [Entry Level Software Engineer - Atlanta, GA](https://jobseveryhour.com/job/entry-level-software-engineer-atlanta-ga-cox-enterprises/) | Atlanta GA | $74K - $111K | 2026-11-16 |
@@ -237,8 +238,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **DXC Technology** | [Junior SAP Logistics Consultant](https://jobseveryhour.com/job/junior-sap-logistics-consultant-dxc-technology/) | HUN - BU - BUDAPEST | — | 2026-11-11 |
 | **Ares Operations** | [Associate, Data Platform Engineering](https://jobseveryhour.com/job/associate-data-platform-engineering-ares-operations/) | New York, NY | — | 2026-11-11 |
 | **Ares Operations** | [Associate, Data Platform Engineering](https://jobseveryhour.com/job/associate-data-platform-engineering-ares-operations-2/) | New York, NY | — | 2026-11-11 |
-| **Highmark Health** | [Graduate Nurse 9C Neuro Trauma Telemetry, Allegheny General](https://jobseveryhour.com/job/graduate-nurse-9c-neuro-trauma-telemetry-allegheny-general-highmark-health/) | Pittsburgh PA, 15212, 320 E N Ave. | — | 2026-11-11 |
-| **Highmark Health** | [RN E8 Medical Telemetry (New Grad), West Penn Hospital](https://jobseveryhour.com/job/rn-e8-medical-telemetry-new-grad-west-penn-hospital-highmark-health/) | Pittsburgh PA, 15224, West Penn 4800 Friendship Ave | — | 2026-11-11 |
 | **eigenblue** | [(Junior) Backend Engineer - AI Agents & LLM Integration (m/f/d)](https://jobseveryhour.com/job/junior-backend-engineer-ai-agents-llm-integration-m-f-d-eigenblue/) | Munich, Germany | — | 2026-11-10 |
 | **Tighe & Bond** | [Entry Level Staff Engineer - Structural Building Design - Summer 2027](https://jobseveryhour.com/job/entry-level-staff-engineer-structural-building-design-summer-tighe-bond/) | Sandwich, MA, US · Remote | — | 2026-11-10 |
 | **Motorola Solutions** | [Jr. Software Engineer, AI Agent Platform](https://jobseveryhour.com/job/jr-software-engineer-ai-agent-platform-motorola-solutions/) | Ontario Remote Work; British Columbia Remote Work | — | 2026-11-10 |
@@ -249,45 +248,36 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **10Pearls** | [Associate /Software Architect - .Net + React + Azure](https://jobseveryhour.com/job/associate-software-architect-net-react-azure-10pearls/) | Lahore, Karachi, Islamabad, Pakistan | — | 2026-11-10 |
 | **IQVIA** | [Fresh Graduate Data Analyst (Python/SQL) - French Native Speaker (Spain Remote)](https://jobseveryhour.com/job/fresh-graduate-data-analyst-python-sql-french-native-speaker-iqvia/) | Madrid, Spain | — | 2026-11-10 |
 | **The Gund** | [Entry Level CNC Programmer Operator I](https://jobseveryhour.com/job/entry-level-cnc-programmer-operator-i-the-gund/) | Amsterdam, NY, USA | $25 - $33 an hour | 2026-11-10 |
-| **Paystand** | [Junior Fullstack Engineer](https://jobseveryhour.com/job/junior-fullstack-engineer-paystand/) | Ciudad de México | — | 2026-11-09 |
 | **Exadel** | [Associate Database Administrator (SQL Server, Oracle)](https://jobseveryhour.com/job/associate-database-administrator-sql-server-oracle-exadel/) | São Paulo, Brazil | — | 2026-11-09 |
 | **Axon** | [Junior Android Developer](https://jobseveryhour.com/job/software-engineer-i-axon/) | Romania-Bucharest Office; Romania-Timisoara Office | — | 2026-11-09 |
 | **Braiins** | [Scientific software engineer (junior Rust)](https://jobseveryhour.com/job/rust-developer-for-braiins-os-braiins/) | Braiins | — | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-3/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
-| **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-4/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-5/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
-| **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-6/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-7/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-8/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-9/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-10/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
-| **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-11/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
-| **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-12/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Nominal** | [Graduate Software Engineer/Mission Dev Engineer - London](https://jobseveryhour.com/job/graduate-software-engineer-mission-dev-engineer-london-nominal/) | London, United Kingdom | £86K - £120K | 2026-11-09 |
 | **Electrum Software** | [2027 Software Developer Graduate Programme](https://jobseveryhour.com/job/2027-software-developer-graduate-programme-electrum-software/) | Cape Town, Western Cape, South Africa | — | 2026-11-09 |
 | **Morgan Stanley** | [Associate, Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-morgan-stanley-2/) | Alpharetta, Georgia, United States of America | $136K - $136K | 2026-11-09 |
+| **Manulife** | [Associate Front End Software Engineer (Salesforce)](https://jobseveryhour.com/job/associate-front-end-software-engineer-salesforce-manulife/) | Makati City | — | 2026-11-09 |
 | **Belay Technologies** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-belay-technologies-3/) | Columbia, MD | $70K - $190K | 2026-11-09 |
 | **DXC Technology** | [Junior Fullstack Developer](https://jobseveryhour.com/job/junior-fullstack-developer-dxc-technology/) | BGR - SOFIA | — | 2026-11-09 |
 | **Credence** | [Junior SAP ABAP Developer](https://jobseveryhour.com/job/junior-sap-abap-developer-credence/) | McLean, Virginia, United States | $100K - $130K | 2026-11-09 |
-| **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-2/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-13/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-15/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-16/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
-| **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-17/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-18/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-19/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-20/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-21/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-22/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
-| **Applied Systems** | [Associate Salesforce Administrator](https://jobseveryhour.com/job/associate-salesforce-administrator-applied-systems/) | United States; Canada | $62K - $80K | 2026-11-06 |
+| **Applied Systems** | [Associate Salesforce Administrator](https://jobseveryhour.com/job/associate-salesforce-administrator-applied-systems/) | United States; Canada | CA$62K - CA$80K | 2026-11-06 |
 | **Dev.Pro** | [Junior Software Engineer (Angular, Node.js) - OP02304](https://jobseveryhour.com/job/junior-software-engineer-angular-node-js-op02304-dev-pro/) | Porto, Porto District, Portugal · Remote | — | 2026-11-06 |
 | **Nasdaq** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-nasdaq/) | Lithuania - Vilnius | €35K - €61K | 2026-11-06 |
+| **Navitas Business Consulting** | [26-1140: Junior Solutions Architect - Herndon, VA](https://jobseveryhour.com/job/26-1140-solutions-architect-herndon-va-navitas-business-consulting/) | Herndon, VA | $100K - $160K | 2026-11-06 |
 | **Critical Environment Technologies** | [Junior Application Engineer](https://jobseveryhour.com/job/junior-application-engineer-critical-environment-technologies/) | Delta, British Columbia, Canada | — | 2026-11-06 |
-| **Highmark Health** | [Graduate Nurse 12A Telemetry, Allegheny General](https://jobseveryhour.com/job/graduate-nurse-12a-telemetry-allegheny-general-highmark-health/) | Pittsburgh PA, 15212, 320 E N Ave. | — | 2026-11-06 |
-| **Highmark Health** | [Graduate Nurse 5A Telemetry Observation, Allegheny General](https://jobseveryhour.com/job/graduate-nurse-5a-telemetry-observation-allegheny-general-highmark-health/) | Pittsburgh PA, 15212, 320 E N Ave. | — | 2026-11-06 |
-| **Highmark Health** | [Graduate Nurse 5C Medicine Telemetry, Allegheny General](https://jobseveryhour.com/job/graduate-nurse-5c-medicine-telemetry-allegheny-general-highmark-health/) | Pittsburgh PA, 15212, 320 E N Ave. | — | 2026-11-06 |
-| **Highmark Health** | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General](https://jobseveryhour.com/job/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-highmark-health/) | Pittsburgh PA, 15212, 320 E N Ave. | — | 2026-11-06 |
 | **Highmark Health** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-highmark-health/) | PA, Working at Home - Pennsylvania; MD, Working at Home - Maryland; WA, Working at Home - Washington · Remote | — | 2026-11-05 |
 | **Cisco** | [Junior Software Engineer - ETR - Israel](https://jobseveryhour.com/job/junior-software-engineer-etr-israel-cisco/) | Caesarea, Israel | — | 2026-11-05 |
 | **Cisco** | [Junior Software Engineer - Webex - Slovakia](https://jobseveryhour.com/job/junior-software-engineer-webex-slovakia-cisco/) | Bratislava, Slovakia | — | 2026-11-05 |
@@ -297,19 +287,29 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Hitachi** | [Graduate Automation Engineer](https://jobseveryhour.com/job/graduate-automation-engineer-hitachi/) | Stone, Staffordshire, United Kingdom | — | 2026-11-05 |
 | **PFH Technology** | [Associate Solutions Architect](https://jobseveryhour.com/job/associate-solutions-architect-pfh-technology/) | Dublin, Ireland | — | 2026-11-05 |
 | **GDIT** | [Jr. Net, C#, SQL Developer - Active Top Secret required](https://jobseveryhour.com/job/jr-net-c-sql-developer-active-top-secret-required-gdit/) | USA DC Washington | $81K - $92K | 2026-11-05 |
-| **GBMC HealthCare** | [Unit 42 (Medicine/Telemetry/Oncology), New Graduate Registered Nurse 1 - Nightshift (7pm-7:30am) with $5,000 SIGN-ON BONUS!](https://jobseveryhour.com/job/unit-42-medicine-telemetry-oncology-new-graduate-registered-gbmc-healthcare/) | GBMC Hospital | — | 2026-11-05 |
-| **GBMC HealthCare** | [Unit 42 (Medicine/Telemetry/Oncology), New Graduate Registered Nurse 1 - Dayshift (7am-7:30pm)](https://jobseveryhour.com/job/unit-42-medicine-telemetry-oncology-new-graduate-registered-gbmc-healthcare-2/) | GBMC Hospital | — | 2026-11-05 |
 | **Myriad360** | [Junior AI and Automation Engineer](https://jobseveryhour.com/job/junior-ai-and-automation-engineer-myriad360/) | Remote - United States | $85K | 2026-11-04 |
 | **Shield AI** | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobseveryhour.com/job/engineer-i-software-test-and-automation-new-grad-6218-shield-ai/) | San Diego, CA, US | $77K - $116K | 2026-11-04 |
 | **Global Draw** | [Associate QA Engineer, Software](https://jobseveryhour.com/job/associate-qa-engineer-software-global-draw/) | Bangalore, India | — | 2026-11-04 |
 | **BAE Systems OneArc** | [Junior Content QA Analyst - Military training simulation (PRG)](https://jobseveryhour.com/job/junior-content-qa-analyst-military-training-simulation-prg-bae-systems-onearc/) | Prague, Karlín, Czech Republic | — | 2026-11-04 |
-| **Concord Hospital** | [RN, Telemetry, Nights 7 pm - 7 am, New Night Rate, New Grads Welcome](https://jobseveryhour.com/job/rn-telemetry-nights-7-pm-7-am-new-night-rate-new-grads-welco-concord-hospital/) | Laconia, New Hampshire; Franklin, New Hampshire | — | 2026-11-04 |
 | **Duolingo** | [QA Specialist I, Recent Graduate](https://jobseveryhour.com/job/qa-specialist-i-recent-graduate-duolingo/) | New York, NY; Pittsburgh, PA | $68K - $78K | 2026-11-03 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-14/) | Lanham, MD, US | $66K - $106K | 2026-11-03 |
 | **Leidos** | [Junior Software Engineer (SWE-1)](https://jobseveryhour.com/job/junior-software-engineer-swe-1-leidos/) | 3325 Fort George G. Meade MD | $70K - $126K | 2026-11-03 |
 | **Combined Solutions** | [Entry Level Team Lead](https://jobseveryhour.com/job/entry-level-team-lead-combined-solutions/) | lake mary, FL | $55K - $65K | 2026-11-03 |
-| **Highmark Health** | [RN - Telemetry Intermediate Care (NEW GRADS) Jefferson](https://jobseveryhour.com/job/rn-telemetry-intermediate-care-new-grads-jefferson-highmark-health/) | Jefferson Hills PA, 15025, 565 Coal Valley Road | — | 2026-11-03 |
-| **Highmark Health** | [RN T9 Progressive Care/Telemetry (New Grad), West Penn Hospital](https://jobseveryhour.com/job/rn-t9-progressive-care-telemetry-new-grad-west-penn-hospital-highmark-health/) | Pittsburgh PA, 15224, West Penn 4800 Friendship Ave | — | 2026-11-03 |
+| **Verkada** | [Backend Software Engineer - University Graduate 2027](https://jobseveryhour.com/job/backend-software-engineer-university-graduate-2027-verkada/) | San Mateo, CA United States | $120K - $140K | 2026-11-02 |
+| **Databricks** | [Software Engineer - New Grad (2027 Start) - London](https://jobseveryhour.com/job/software-engineer-new-grad-2027-start-london-databricks/) | London, United Kingdom | — | 2026-11-02 |
+| **Leidos** | [Jr AI Native Software Developer](https://jobseveryhour.com/job/jr-ai-native-software-developer-leidos/) | Reston, VA | $87K - $157K | 2026-11-02 |
+| **European Dynamics** | [Junior .NET Web Developer](https://jobseveryhour.com/job/junior-net-web-developer-european-dynamics/) | Athens, Attica, Greece | — | 2026-11-02 |
+| **European Dynamics** | [Junior Java Web Developer / Tester (Remote/Thessaloniki)](https://jobseveryhour.com/job/junior-java-web-developer-tester-remote-thessaloniki-european-dynamics/) | Thessaloniki, Central Macedonia, Greece · Remote | — | 2026-11-02 |
+| **European Dynamics** | [Junior Business Analyst/Software Tester fluent in French](https://jobseveryhour.com/job/junior-business-analyst-software-tester-fluent-in-french-european-dynamics/) | Crete, Greece · Remote | — | 2026-11-02 |
+| **European Dynamics** | [Junior QA Engineer](https://jobseveryhour.com/job/junior-qa-engineer-european-dynamics/) | Thessaloniki, Central Macedonia, Greece · Remote | — | 2026-11-02 |
+| **European Dynamics** | [Software Tester/ Junior IT Consultant fluent in German](https://jobseveryhour.com/job/software-tester-junior-it-consultant-fluent-in-german-european-dynamics/) | Cyprus · Remote | — | 2026-11-02 |
+| **Suntech Innovation** | [Strong Junior Manual QA (Agency team)](https://jobseveryhour.com/job/strong-junior-manual-qa-agency-team-suntech-innovation/) | Ukraine · Remote | — | 2026-11-02 |
+| **Ciena** | [Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)](https://jobseveryhour.com/job/analog-and-mixed-signal-modelling-architect-masters-or-phd-n-ciena/) | Ottawa | CA$77K - CA$123K | 2026-11-02 |
+| **European Dynamics** | [Junior Java Developer](https://jobseveryhour.com/job/junior-java-developer-european-dynamics/) | Athens, Attica, Greece · Remote | — | 2026-11-02 |
+| **European Dynamics** | [Junior Java Developer](https://jobseveryhour.com/job/junior-java-developer-european-dynamics-2/) | Brussels, Brussels, Belgium | — | 2026-11-02 |
+| **European Dynamics** | [Junior Java Developer / DevOps Engineer (Remote/Thessaloniki)](https://jobseveryhour.com/job/junior-java-developer-devops-engineer-remote-thessaloniki-european-dynamics/) | Thessaloniki, Central Macedonia, Greece · Remote | — | 2026-11-02 |
+| **European Dynamics** | [Junior Java Developer/Consultant](https://jobseveryhour.com/job/junior-java-developer-consultant-european-dynamics/) | Athens, Attica, Greece · Remote | — | 2026-11-02 |
+| **European Dynamics** | [Junior Java Programmer](https://jobseveryhour.com/job/junior-java-programmer-european-dynamics/) | Athens, Attica, Greece · Remote | — | 2026-11-02 |
 
 ## More
 
