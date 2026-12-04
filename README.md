@@ -12,6 +12,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | --- | --- | --- | --- | --- |
 | **Meyer Distributing** | [Junior Full Stack Developer](https://jobseveryhour.com/job/junior-full-stack-developer-meyer-distributing-2/) | Indianapolis, IN, USA | — | 2026-12-03 |
 | **Forge Biologics** | [Associate Manager, QA Operations - AAV Manufacturing (2nd shift)](https://jobseveryhour.com/job/associate-manager-qa-operations-aav-manufacturing-2nd-shift-forge-biologics-2/) | Columbus, Ohio | — | 2026-12-03 |
+| **Astera Labs** | [Junior Firmware SW Engineer](https://jobseveryhour.com/job/junior-firmware-sw-engineer-astera-labs/) | Tel Aviv-Yafo, Tel Aviv District, Israel | — | 2026-12-03 |
 | **Ivalua** | [Associate Customer Application Engineer (.NET, SQL, C#)](https://jobseveryhour.com/job/associate-customer-application-engineer-net-sql-c-ivalua-2/) | Pune, Maharashtra - India | — | 2026-12-03 |
 | **Tekion** | [Associate Architect Fullstack](https://jobseveryhour.com/job/associate-architect-fullstack-tekion/) | Bangalore HQ | — | 2026-12-03 |
 | **Alten México** | [2040 Global Safety Performance Engineer JR](https://jobseveryhour.com/job/2040-global-safety-performance-engineer-jr-alten-m-xico/) | Santiago de Querétaro, Querétaro, Mexico | — | 2026-12-03 |
@@ -218,7 +219,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Faith Technologies** | [Associate Product Architect](https://jobseveryhour.com/job/associate-product-architect-faith-technologies-2/) | WI - Menasha; FL - Indian Town; AZ - Phoenix | — | 2026-11-16 |
 | **DXC Technology** | [ServiceNow Technical Consultant (Fresh Graduate)](https://jobseveryhour.com/job/servicenow-technical-consultant-fresh-graduate-dxc-technology/) | ARE - DU - DUBAI | — | 2026-11-16 |
 | **Julius Baer** | [Junior SAP PaPM Analyst 100% (f/m/d)](https://jobseveryhour.com/job/junior-sap-papm-analyst-100-f-m-d-julius-baer/) | Madrid | — | 2026-11-16 |
-| **CCR** | [Associate Software Developer](https://jobseveryhour.com/job/associate-software-developer-ccr/) | Cedar Rapids, IA, USA | — | 2026-11-12 |
 | **DXC Technology** | [Associate Manager Software Engineering](https://jobseveryhour.com/job/associate-manager-software-engineering-dxc-technology/) | IND - AP - HYDERABAD | — | 2026-11-13 |
 | **DXC Technology** | [Associate Manager Software Engineering](https://jobseveryhour.com/job/associate-manager-software-engineering-dxc-technology-2/) | IND - KA - BANGALORE | — | 2026-11-13 |
 | **Boeing** | [Associate Missions Systems Software Engineer - Embedded](https://jobseveryhour.com/job/associate-missions-systems-software-engineer-embedded-boeing/) | USA - Berkeley, MO | $99K - $135K | 2026-11-13 |
