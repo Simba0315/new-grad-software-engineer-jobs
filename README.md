@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**742 open right now · updated 2026-12-05.** The list below shows the 300 newest. Jobs come from
+**742 open right now · updated 2026-12-06.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -25,7 +25,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Blp Digital** | [Junior Project Manager (ERP Automation)](https://jobseveryhour.com/job/junior-project-manager-erp-automation-blp-digital-3/) | Munich | — | 2026-12-02 |
 | **General Dynamics Mission Systems** | [Software Engineer – Entry Level](https://jobseveryhour.com/job/software-engineer-entry-level-general-dynamics-mission-systems-5/) | Huntsville, AL, US | $86K | 2026-12-02 |
 | **Riverside Research Institute** | [Jr Software Engineer](https://jobseveryhour.com/job/jr-software-engineer-riverside-research-institute/) | Beavercreek, OH, US | $75K - $95K | 2026-12-02 |
-| **Devsinc** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-devsinc-3/) | Lahore, Punjab, Pakistan | — | 2026-12-02 |
+| **Devsinc** | [Associate Software Engineer - Data + AI](https://jobseveryhour.com/job/associate-software-engineer-devsinc-3/) | Lahore, Punjab, Pakistan | — | 2026-12-02 |
 | **Red Arch Solutions** | [Jr. Software Engineer](https://jobseveryhour.com/job/jr-software-engineer-red-arch-solutions-2/) | Annapolis Junction, MD | $90K - $105K | 2026-12-02 |
 | **Allwyn UK** | [Associate Security Architect - 9 Months FTC](https://jobseveryhour.com/job/associate-security-architect-allwyn-uk/) | Warrington, England, United Kingdom | — | 2026-12-02 |
 | **Verkada** | [Embedded Software Engineer - University Graduate 2027](https://jobseveryhour.com/job/embedded-software-engineer-university-graduate-2027-verkada/) | San Mateo, CA United States | $120K - $140K | 2026-12-01 |
@@ -210,7 +210,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Canonical** | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://jobseveryhour.com/job/graduate-software-engineer-open-source-and-linux-canonical-u-canonical-2/) | Home based - Worldwide | — | 2026-11-16 |
 | **Peraton** | [Entry-level Software Engineer - TS/SCI w Poly](https://jobseveryhour.com/job/entry-level-software-engineer-ts-sci-w-poly-peraton/) | Fort Meade, MD, US | $66K - $106K | 2026-11-16 |
 | **Tighe & Bond** | [Entry Level Staff Engineer - Site Civil Design - Summer 2027](https://jobseveryhour.com/job/entry-level-staff-engineer-site-civil-design-summer-2027-tighe-bond/) | Rhinebeck, NY, US · Remote | — | 2026-11-16 |
-| **Tighe & Bond** | [Entry Level Staff Engineer - Geotechnical](https://jobseveryhour.com/job/entry-level-staff-engineer-geotechnical-tighe-bond/) | Westfield, MA, US · Remote | — | 2026-11-16 |
+| **Tighe & Bond** | [Entry Level Staff Engineer - Geotechnical](https://jobseveryhour.com/job/entry-level-staff-engineer-geotechnical-tighe-bond/) | Westfield, MA, US | $65K | 2026-11-16 |
 | **Ciena** | [Embedded Software Engineer - New Grad](https://jobseveryhour.com/job/embedded-software-engineer-new-grad-ciena/) | Ottawa | CA$72K - CA$115K | 2026-11-16 |
 | **NCR Atleos** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-ncr-atleos/) | DUNDEE, GBR | £28K - £30K | 2026-11-16 |
 | **Cox Enterprises** | [Entry Level Software Engineer - Atlanta, GA](https://jobseveryhour.com/job/entry-level-software-engineer-atlanta-ga-cox-enterprises/) | Atlanta GA | $74K - $111K | 2026-11-16 |
@@ -257,13 +257,13 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **DXC Technology** | [Junior SAP Logistics Consultant](https://jobseveryhour.com/job/junior-sap-logistics-consultant-dxc-technology/) | HUN - BU - BUDAPEST | — | 2026-11-11 |
 | **Ares Operations** | [Associate, Data Platform Engineering](https://jobseveryhour.com/job/associate-data-platform-engineering-ares-operations/) | New York, NY | — | 2026-11-11 |
 | **Ares Operations** | [Associate, Data Platform Engineering](https://jobseveryhour.com/job/associate-data-platform-engineering-ares-operations-2/) | New York, NY | — | 2026-11-11 |
-| **eigenblue** | [(Junior) Backend Engineer - AI Agents & LLM Integration (m/f/d)](https://jobseveryhour.com/job/junior-backend-engineer-ai-agents-llm-integration-m-f-d-eigenblue/) | Munich, Germany | — | 2026-11-10 |
 | **Tighe & Bond** | [Entry Level Staff Engineer - Structural Building Design - Summer 2027](https://jobseveryhour.com/job/entry-level-staff-engineer-structural-building-design-summer-tighe-bond/) | Sandwich, MA, US · Remote | — | 2026-11-10 |
 | **Motorola Solutions** | [Jr. Software Engineer, AI Agent Platform](https://jobseveryhour.com/job/jr-software-engineer-ai-agent-platform-motorola-solutions/) | Ontario Remote Work; British Columbia Remote Work | — | 2026-11-10 |
 | **Morgan Stanley** | [Associate, Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-morgan-stanley/) | Alpharetta GA 3, United States | $171K - $171K | 2026-11-10 |
 | **NVIDIA** | [AI Computing Software Developer - New College Graduate 2027](https://jobseveryhour.com/job/ai-computing-software-developer-new-college-graduate-2027-nvidia/) | Taiwan, Taipei | — | 2026-11-10 |
 | **Philadelphia Corporation for Aging** | [Junior Software Developer](https://jobseveryhour.com/job/junior-software-developer-philadelphia-corporation-for-aging/) | Philadelphia, PA, USA | — | 2026-11-10 |
 | **Belay Technologies** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-belay-technologies-2/) | Fort Meade, MD | $70K - $190K | 2026-11-10 |
+| **eigenblue** | [(Junior) Backend Engineer - AI Agents & LLM Integration (m/f/d)](https://jobseveryhour.com/job/junior-backend-engineer-ai-agents-llm-integration-m-f-d-eigenblue/) | Munich, Germany | — | 2026-11-10 |
 | **10Pearls** | [Associate /Software Architect - .Net + React + Azure](https://jobseveryhour.com/job/associate-software-architect-net-react-azure-10pearls/) | Lahore, Karachi, Islamabad, Pakistan | — | 2026-11-10 |
 | **IQVIA** | [Fresh Graduate Data Analyst (Python/SQL) - French Native Speaker (Spain Remote)](https://jobseveryhour.com/job/fresh-graduate-data-analyst-python-sql-french-native-speaker-iqvia/) | Madrid, Spain | — | 2026-11-10 |
 | **Exadel** | [Associate Database Administrator (SQL Server, Oracle)](https://jobseveryhour.com/job/associate-database-administrator-sql-server-oracle-exadel/) | São Paulo, Brazil | — | 2026-11-09 |
