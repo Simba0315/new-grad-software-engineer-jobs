@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**742 open right now · updated 2026-12-06.** The list below shows the 300 newest. Jobs come from
+**741 open right now · updated 2026-12-06.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -24,7 +24,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **VITRA Health** | [Junior Salesforce & Business Applications Administrator](https://jobseveryhour.com/job/junior-salesforce-business-applications-administrator-vitra-health/) | Braintree, Massachusetts, United States | $70K - $78K | 2026-12-03 |
 | **Blp Digital** | [Junior Project Manager (ERP Automation)](https://jobseveryhour.com/job/junior-project-manager-erp-automation-blp-digital-3/) | Munich | — | 2026-12-02 |
 | **General Dynamics Mission Systems** | [Software Engineer – Entry Level](https://jobseveryhour.com/job/software-engineer-entry-level-general-dynamics-mission-systems-5/) | Huntsville, AL, US | $86K | 2026-12-02 |
-| **Riverside Research Institute** | [Jr Software Engineer](https://jobseveryhour.com/job/jr-software-engineer-riverside-research-institute/) | Beavercreek, OH, US | $75K - $95K | 2026-12-02 |
 | **Devsinc** | [Associate Software Engineer - Data + AI](https://jobseveryhour.com/job/associate-software-engineer-devsinc-3/) | Lahore, Punjab, Pakistan | — | 2026-12-02 |
 | **Red Arch Solutions** | [Jr. Software Engineer](https://jobseveryhour.com/job/jr-software-engineer-red-arch-solutions-2/) | Annapolis Junction, MD | $90K - $105K | 2026-12-02 |
 | **Allwyn UK** | [Associate Security Architect - 9 Months FTC](https://jobseveryhour.com/job/associate-security-architect-allwyn-uk/) | Warrington, England, United Kingdom | — | 2026-12-02 |
@@ -310,6 +309,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-14/) | Lanham, MD, US | $66K - $106K | 2026-11-03 |
 | **Leidos** | [Junior Software Engineer (SWE-1)](https://jobseveryhour.com/job/junior-software-engineer-swe-1-leidos/) | 3325 Fort George G. Meade MD | $70K - $126K | 2026-11-03 |
 | **Combined Solutions** | [Entry Level Team Lead](https://jobseveryhour.com/job/entry-level-team-lead-combined-solutions/) | lake mary, FL | $55K - $65K | 2026-11-03 |
+| **Verkada** | [Backend Software Engineer - University Graduate 2027](https://jobseveryhour.com/job/backend-software-engineer-university-graduate-2027-verkada/) | San Mateo, CA United States | $120K - $140K | 2026-11-02 |
 
 ## More
 
