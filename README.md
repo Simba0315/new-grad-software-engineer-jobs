@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**741 open right now · updated 2026-12-06.** The list below shows the 300 newest. Jobs come from
+**740 open right now · updated 2026-12-07.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -16,7 +16,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **BerryDunn** | [Junior Salesforce Administrator](https://jobseveryhour.com/job/junior-salesforce-administrator-berrydunn/) | Remote, US | $65K - $75K | 2026-12-04 |
 | **Meyer Distributing** | [Junior Full Stack Developer](https://jobseveryhour.com/job/junior-full-stack-developer-meyer-distributing-2/) | Indianapolis, IN, USA | — | 2026-12-03 |
 | **Forge Biologics** | [Associate Manager, QA Operations - AAV Manufacturing (2nd shift)](https://jobseveryhour.com/job/associate-manager-qa-operations-aav-manufacturing-2nd-shift-forge-biologics-2/) | Columbus, Ohio | — | 2026-12-03 |
-| **Astera Labs** | [Junior Firmware SW Engineer](https://jobseveryhour.com/job/junior-firmware-sw-engineer-astera-labs/) | Tel Aviv-Yafo, Tel Aviv District, Israel | — | 2026-12-03 |
 | **Ivalua** | [Associate Customer Application Engineer (.NET, SQL, C#)](https://jobseveryhour.com/job/associate-customer-application-engineer-net-sql-c-ivalua-2/) | Pune, Maharashtra - India | — | 2026-12-03 |
 | **Tekion** | [Associate Architect Fullstack](https://jobseveryhour.com/job/associate-architect-fullstack-tekion/) | Bangalore HQ | — | 2026-12-03 |
 | **General Dynamics Mission Systems** | [Junior Embedded Software Engineer (cleared)](https://jobseveryhour.com/job/junior-embedded-software-engineer-cleared-general-dynamics-mission-systems-4/) | Orlando, FL, US · Remote | $100K | 2026-12-03 |
@@ -310,6 +309,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Leidos** | [Junior Software Engineer (SWE-1)](https://jobseveryhour.com/job/junior-software-engineer-swe-1-leidos/) | 3325 Fort George G. Meade MD | $70K - $126K | 2026-11-03 |
 | **Combined Solutions** | [Entry Level Team Lead](https://jobseveryhour.com/job/entry-level-team-lead-combined-solutions/) | lake mary, FL | $55K - $65K | 2026-11-03 |
 | **Verkada** | [Backend Software Engineer - University Graduate 2027](https://jobseveryhour.com/job/backend-software-engineer-university-graduate-2027-verkada/) | San Mateo, CA United States | $120K - $140K | 2026-11-02 |
+| **Databricks** | [Software Engineer - New Grad (2027 Start) - London](https://jobseveryhour.com/job/software-engineer-new-grad-2027-start-london-databricks/) | London, United Kingdom | — | 2026-11-02 |
 
 ## More
 
