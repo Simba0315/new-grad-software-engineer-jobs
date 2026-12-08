@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**740 open right now · updated 2026-12-07.** The list below shows the 300 newest. Jobs come from
+**738 open right now · updated 2026-12-08.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **MongoDB** | [Associate Solutions Architect](https://jobseveryhour.com/job/associate-solutions-architect-mongodb-3/) | Austin; Boston | $70K - $138K | 2026-12-07 |
+| **MongoDB** | [Associate Solutions Architect](https://jobseveryhour.com/job/associate-solutions-architect-mongodb-2/) | Barcelona | — | 2026-12-07 |
 | **Flatiron Health** | [Associate Research Scientist, Statistical Programming (Contractor)](https://jobseveryhour.com/job/associate-research-scientist-statistical-programming-contrac-flatiron-health/) | Durham office | $52 - $85 an hour | 2026-12-04 |
 | **Astro Mechanica** | [Airframe Build Engineer (Early Career)](https://jobseveryhour.com/job/airframe-build-engineer-early-career-astro-mechanica-2/) | San Francisco | $120K - $130K | 2026-12-04 |
 | **MongoDB** | [Associate Solutions Architect](https://jobseveryhour.com/job/associate-solutions-architect-mongodb/) | Dublin, Ireland | — | 2026-12-04 |
@@ -104,7 +106,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Ciena** | [Embedded Software Developer - New Grad](https://jobseveryhour.com/job/embedded-software-developer-new-grad-ciena/) | Ottawa | CA$76K - CA$122K | 2026-11-24 |
 | **Motorola Solutions** | [Junior Full Stack Engineer](https://jobseveryhour.com/job/junior-full-stack-engineer-motorola-solutions/) | Edinburgh, UK (ZUK129) | — | 2026-11-24 |
 | **webAI** | [Jr Software Developer](https://jobseveryhour.com/job/jr-software-developer-webai/) | Austin, TX | — | 2026-11-23 |
-| **Abound** | [Junior Python Software Engineer](https://jobseveryhour.com/job/junior-python-software-engineer-abound/) | London | — | 2026-11-23 |
 | **WuXi AppTec** | [(Junior) Manager Quality Assurance (all genders)](https://jobseveryhour.com/job/junior-manager-quality-assurance-all-genders-wuxi-apptec/) | — | — | 2026-11-23 |
 | **Peraton** | [Junior Business Systems/Financial Analyst](https://jobseveryhour.com/job/junior-business-systems-financial-analyst-peraton/) | Chantilly, VA, US | $104K - $166K | 2026-11-23 |
 | **Boeing Subsidiaries** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-boeing-subsidiaries/) | USA - Maryland Heights, MO | $82K - $91K | 2026-11-23 |
@@ -266,7 +267,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **IQVIA** | [Fresh Graduate Data Analyst (Python/SQL) - French Native Speaker (Spain Remote)](https://jobseveryhour.com/job/fresh-graduate-data-analyst-python-sql-french-native-speaker-iqvia/) | Madrid, Spain | — | 2026-11-10 |
 | **Exadel** | [Associate Database Administrator (SQL Server, Oracle)](https://jobseveryhour.com/job/associate-database-administrator-sql-server-oracle-exadel/) | São Paulo, Brazil | — | 2026-11-09 |
 | **Axon** | [Junior Android Developer](https://jobseveryhour.com/job/software-engineer-i-axon/) | Romania-Bucharest Office; Romania-Timisoara Office | — | 2026-11-09 |
-| **Braiins** | [Scientific software engineer (junior Rust)](https://jobseveryhour.com/job/rust-developer-for-braiins-os-braiins/) | Braiins | — | 2026-11-09 |
+| **Braiins** | [Scientific Software Engineer (Junior Rust)](https://jobseveryhour.com/job/rust-developer-for-braiins-os-braiins/) | Braiins | — | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-3/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-5/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-7/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
@@ -302,7 +303,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **PFH Technology** | [Associate Solutions Architect](https://jobseveryhour.com/job/associate-solutions-architect-pfh-technology/) | Dublin, Ireland | — | 2026-11-05 |
 | **GDIT** | [Jr. Net, C#, SQL Developer - Active Top Secret required](https://jobseveryhour.com/job/jr-net-c-sql-developer-active-top-secret-required-gdit/) | USA DC Washington | $81K - $92K | 2026-11-05 |
 | **Myriad360** | [Junior AI and Automation Engineer](https://jobseveryhour.com/job/junior-ai-and-automation-engineer-myriad360/) | Remote - United States | $85K | 2026-11-04 |
-| **Shield AI** | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobseveryhour.com/job/engineer-i-software-test-and-automation-new-grad-6218-shield-ai/) | San Diego, CA, US | $77K - $116K | 2026-11-04 |
 | **Global Draw** | [Associate QA Engineer, Software](https://jobseveryhour.com/job/associate-qa-engineer-software-global-draw/) | Bangalore, India | — | 2026-11-04 |
 | **BAE Systems OneArc** | [Junior Content QA Analyst - Military training simulation (PRG)](https://jobseveryhour.com/job/junior-content-qa-analyst-military-training-simulation-prg-bae-systems-onearc/) | Prague, Karlín, Czech Republic | — | 2026-11-04 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-14/) | Lanham, MD, US | $66K - $106K | 2026-11-03 |
