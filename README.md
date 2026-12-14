@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**733 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
+**735 open right now · updated 2026-12-14.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -12,7 +12,10 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | --- | --- | --- | --- | --- |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://jobseveryhour.com/job/new-graduate-engineer-software-starshield-spacex/) | Hawthorne, CA | $125K - $160K | 2026-12-11 |
 | **Airwallex** | [Associate, Underwriting/Merchant Risk (Quality Assurance Operations)](https://jobseveryhour.com/job/operations-quality-assurance-associate-merchant-risk-underwr-airwallex/) | SG - Singapore | — | 2026-12-11 |
+| **MRO** | [Associate Salesforce Administrator](https://jobseveryhour.com/job/associate-salesforce-administrator-mro/) | Remote, US | $30 - $40 an hour | 2026-12-11 |
 | **Netic** | [Software Engineer, Product (New Grad)](https://jobseveryhour.com/job/software-engineer-product-new-grad-netic/) | San Francisco | $145K - $330K | 2026-12-11 |
+| **Fintech OS SRL** | [Junior AI Software Engineer](https://jobseveryhour.com/job/junior-ai-software-engineer-fintech-os-srl/) | Bucharest, Romania | — | 2026-12-11 |
+| **Fintech OS SRL** | [Junior AI Software Engineer](https://jobseveryhour.com/job/junior-ai-software-engineer-fintech-os-srl-2/) | Bucharest, Romania | — | 2026-12-11 |
 | **Book of the Month** | [Associate Product Engineer](https://jobseveryhour.com/job/associate-product-engineer-book-of-the-month-2/) | New York, NY | $80K - $110K | 2026-12-11 |
 | **Ensono** | [Associate Mainframe Systems Programmer - Network](https://jobseveryhour.com/job/associate-mainframe-systems-programmer-network-ensono/) | Remote - United States | $68K - $97K | 2026-12-10 |
 | **Truelogic** | [Junior Back-End Engineer - Management Solutions (Colombia)](https://jobseveryhour.com/job/junior-back-end-engineer-management-solutions-colombia-truelogic/) | Bogota · Remote | — | 2026-12-10 |
@@ -307,9 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-22/) | Lanham, MD, US | $66K - $106K | 2026-11-06 |
 | **Dev.Pro** | [Junior Software Engineer (Angular, Node.js) - OP02304](https://jobseveryhour.com/job/junior-software-engineer-angular-node-js-op02304-dev-pro/) | Porto, Porto District, Portugal · Remote | — | 2026-11-06 |
 | **Navitas Business Consulting** | [26-1140: Junior Solutions Architect - Herndon, VA](https://jobseveryhour.com/job/26-1140-solutions-architect-herndon-va-navitas-business-consulting/) | Herndon, VA | $100K - $160K | 2026-11-06 |
-| **On Point** | [Product & Project Engineer - Entry Level (Big Game Steel, Wisconsin Based)](https://jobseveryhour.com/job/product-project-engineer-entry-level-wisconsin-based-on-point/) | Remote (WI, US) | — | 2026-11-05 |
-| **Highmark Health** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-highmark-health/) | PA, Working at Home - Pennsylvania; MD, Working at Home - Maryland; WA, Working at Home - Washington · Remote | — | 2026-11-05 |
-| **Cisco** | [Junior Software Engineer - ETR - Israel](https://jobseveryhour.com/job/junior-software-engineer-etr-israel-cisco/) | Caesarea, Israel | — | 2026-11-05 |
 
 ## More
 
