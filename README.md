@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**732 open right now · updated 2026-12-17.** The list below shows the 300 newest. Jobs come from
+**728 open right now · updated 2026-12-17.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -11,8 +11,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | **Immersion Consulting** | [ANALYST (Jr Software Engineer)](https://jobseveryhour.com/job/analyst-jr-software-engineer-immersion-consulting/) | Annapolis, MD, USA | — | 2026-12-16 |
+| **Decision Technologies** | [Junior Quality Assurance Analyst](https://jobseveryhour.com/job/junior-quality-assurance-analyst-decision-technologies/) | Austin, TX | $70K - $80K | 2026-12-16 |
 | **Quora** | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobseveryhour.com/job/software-engineer-new-grad-machine-learning-platform-quora-r-quora/) | Remote - Multiple Locations | $98K - $139K | 2026-12-16 |
-| **Plata Card** | [Automation Engineer - Junior+ [HR Automation]](https://jobseveryhour.com/job/automation-engineer-junior-hr-automation-plata-card/) | Worldwide | — | 2026-12-16 |
 | **Astera Labs** | [Junior Firmware SW Engineer](https://jobseveryhour.com/job/junior-firmware-sw-engineer-astera-labs-2/) | Tel Aviv-Yafo, Tel Aviv District, Israel | — | 2026-12-16 |
 | **EX Squared** | [Junior Full Stack Developer (.Net + Java + TypeScript)](https://jobseveryhour.com/job/junior-full-stack-developer-net-java-typescript-ex-squared/) | Costa Rica · Remote | — | 2026-12-16 |
 | **EX Squared** | [Junior Full Stack Developer (.Net + Java + TypeScript)](https://jobseveryhour.com/job/junior-full-stack-developer-net-java-typescript-ex-squared-2/) | Brazil · Remote | — | 2026-12-16 |
@@ -30,7 +30,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Lexroom** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-lexroom/) | Milan | €30K - €50K | 2026-12-14 |
 | **Truelogic** | [Junior Back-End Engineer - Management Solutions (LATAM)](https://jobseveryhour.com/job/junior-back-end-engineer-management-solutions-latam-truelogic/) | LatAm · Remote | — | 2026-12-14 |
 | **Peraton** | [Junior Software Engineer - Java - Space Missions](https://jobseveryhour.com/job/junior-software-engineer-java-space-missions-peraton/) | Herndon, VA, US | $86K - $138K | 2026-12-14 |
-| **Atlassian** | [Associate Solutions Architect](https://jobseveryhour.com/job/associate-solutions-architect-atlassian/) | Remote | $133K - $174K | 2026-12-14 |
 | **European Dynamics** | [Junior Java Web Developer with German](https://jobseveryhour.com/job/junior-java-web-developer-with-german-european-dynamics/) | Thessaloniki, Central Macedonia, Greece · Remote | — | 2026-12-14 |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://jobseveryhour.com/job/new-graduate-engineer-software-starshield-spacex/) | Hawthorne, CA | $125K - $160K | 2026-12-11 |
 | **Airwallex** | [Associate, Underwriting/Merchant Risk (Quality Assurance Operations)](https://jobseveryhour.com/job/operations-quality-assurance-associate-merchant-risk-underwr-airwallex/) | SG - Singapore | — | 2026-12-11 |
@@ -68,6 +67,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Flatiron Health** | [Associate Research Scientist, Statistical Programming (Contractor)](https://jobseveryhour.com/job/associate-research-scientist-statistical-programming-contrac-flatiron-health/) | Durham office | $52 - $85 an hour | 2026-12-04 |
 | **Astro Mechanica** | [Airframe Build Engineer (Early Career)](https://jobseveryhour.com/job/airframe-build-engineer-early-career-astro-mechanica-2/) | San Francisco | $120K - $130K | 2026-12-04 |
 | **MongoDB** | [Associate Solutions Architect](https://jobseveryhour.com/job/associate-solutions-architect-mongodb/) | Dublin, Ireland | — | 2026-12-04 |
+| **Atlas Systems** | [RP-P1-Junior Software Engineer (FTE)](https://jobseveryhour.com/job/rp-p1-junior-software-engineer-fte-atlas-systems/) | Bengaluru, Karnataka, India | — | 2026-12-04 |
 | **Meyer Distributing** | [Junior Full Stack Developer](https://jobseveryhour.com/job/junior-full-stack-developer-meyer-distributing-2/) | Indianapolis, IN, USA | — | 2026-12-03 |
 | **Forge Biologics** | [Associate Manager, QA Operations - AAV Manufacturing (2nd shift)](https://jobseveryhour.com/job/associate-manager-qa-operations-aav-manufacturing-2nd-shift-forge-biologics-2/) | Columbus, Ohio | — | 2026-12-03 |
 | **Tekion** | [Associate Architect Fullstack](https://jobseveryhour.com/job/associate-architect-fullstack-tekion/) | Bangalore HQ | — | 2026-12-03 |
