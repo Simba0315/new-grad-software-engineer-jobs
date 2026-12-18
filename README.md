@@ -10,6 +10,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Canonical** | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://jobseveryhour.com/job/graduate-software-engineer-open-source-and-linux-canonical-u-canonical-3/) | Home based - Worldwide | — | 2026-12-18 |
 | **Microsoft** | [Entry Level Cloud Solution Architect](https://jobseveryhour.com/job/entry-level-cloud-solution-architect-microsoft/) | — | — | 2026-12-17 |
 | **Engrain** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-engrain/) | Engrain HQ, Greenwood Village, CO, USA | $70K - $80K | 2026-12-16 |
 | **Immersion Consulting** | [ANALYST (Jr Software Engineer)](https://jobseveryhour.com/job/analyst-jr-software-engineer-immersion-consulting/) | Annapolis, MD, USA | — | 2026-12-16 |
@@ -242,7 +243,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Klar Technologies SA de CV SFP** | [Jr Business Architect (FinOps)](https://jobseveryhour.com/job/jr-business-architect-finance-klar-technologies-sa-de-cv-sfp/) | Miguel Hidalgo, Mexico City, Mexico | — | 2026-11-17 |
 | **Scopely** | [Associate VFX Artist - Marvel Strike Force](https://jobseveryhour.com/job/vfx-artist-scopely/) | MX - Mexico City, Mexico | — | 2026-11-16 |
 | **PDW** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-pdw/) | Burlington, MA | — | 2026-11-16 |
-| **Canonical** | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://jobseveryhour.com/job/graduate-software-engineer-open-source-and-linux-canonical-u-canonical-2/) | Home based - Worldwide | — | 2026-11-16 |
 | **Peraton** | [Entry-level Software Engineer - TS/SCI w Poly](https://jobseveryhour.com/job/entry-level-software-engineer-ts-sci-w-poly-peraton/) | Fort Meade, MD, US | $66K - $106K | 2026-11-16 |
 | **Tighe & Bond** | [Entry Level Staff Engineer - Site Civil Design](https://jobseveryhour.com/job/entry-level-staff-engineer-site-civil-design-summer-2027-tighe-bond/) | Rhinebeck, NY, US | $77K | 2026-11-16 |
 | **Tighe & Bond** | [Entry Level Staff Engineer - Geotechnical Engineering](https://jobseveryhour.com/job/entry-level-staff-engineer-geotechnical-tighe-bond/) | Westfield, MA, US | $65K | 2026-11-16 |
