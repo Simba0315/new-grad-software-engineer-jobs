@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**718 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
+**719 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -11,6 +11,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | **Palantir** | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobseveryhour.com/job/forward-deployed-software-engineer-new-grad-commercial-palantir-5/) | Warsaw, Poland | — | 2026-12-18 |
+| **Hedge** | [Software Engineer, New Grad](https://jobseveryhour.com/job/software-engineer-new-grad-hedge/) | San Francisco - In Office | $150K - $180K | 2026-12-18 |
 | **Reachdesk Ltd** | [Junior Business Systems Engineer](https://jobseveryhour.com/job/junior-business-systems-engineer-reachdesk-ltd/) | London, England, United Kingdom | — | 2026-12-18 |
 | **Canonical** | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://jobseveryhour.com/job/graduate-software-engineer-open-source-and-linux-canonical-u-canonical-3/) | Home based - Worldwide | — | 2026-12-18 |
 | **Fincons** | [Low-Code Platform Engineer - Junior](https://jobseveryhour.com/job/low-code-platform-engineer-junior-fincons/) | Bruxelles, Belgium | — | 2026-12-18 |
@@ -309,7 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Braiins** | [Scientific Software Engineer (Junior Rust)](https://jobseveryhour.com/job/rust-developer-for-braiins-os-braiins/) | Braiins | — | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-3/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-5/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
-| **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-7/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 
 ## More
 
