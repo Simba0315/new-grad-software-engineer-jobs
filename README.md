@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**718 open right now · updated 2026-12-18.** The list below shows the 300 newest. Jobs come from
+**716 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Palantir** | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobseveryhour.com/job/forward-deployed-software-engineer-new-grad-commercial-palantir-5/) | Warsaw, Poland | — | 2026-12-18 |
+| **Reachdesk Ltd** | [Junior Business Systems Engineer](https://jobseveryhour.com/job/junior-business-systems-engineer-reachdesk-ltd/) | London, England, United Kingdom | — | 2026-12-18 |
 | **Canonical** | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://jobseveryhour.com/job/graduate-software-engineer-open-source-and-linux-canonical-u-canonical-3/) | Home based - Worldwide | — | 2026-12-18 |
 | **Microsoft** | [Entry Level Cloud Solution Architect](https://jobseveryhour.com/job/entry-level-cloud-solution-architect-microsoft/) | — | — | 2026-12-17 |
 | **Engrain** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-engrain/) | Engrain HQ, Greenwood Village, CO, USA | $70K - $80K | 2026-12-16 |
@@ -308,8 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-10/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Nominal** | [Graduate Software Engineer/Mission Dev Engineer - London](https://jobseveryhour.com/job/graduate-software-engineer-mission-dev-engineer-london-nominal/) | London, United Kingdom | £86K - £120K | 2026-11-09 |
 | **Morgan Stanley** | [Associate, Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-morgan-stanley-2/) | Alpharetta, Georgia, United States of America | $136K - $136K | 2026-11-09 |
-| **Manulife** | [Associate Front End Software Engineer (Salesforce)](https://jobseveryhour.com/job/associate-front-end-software-engineer-salesforce-manulife/) | Makati City | — | 2026-11-09 |
-| **Belay Technologies** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-belay-technologies-3/) | Columbia, MD | $70K - $190K | 2026-11-09 |
 
 ## More
 
