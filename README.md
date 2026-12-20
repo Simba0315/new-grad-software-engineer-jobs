@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**719 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
+**719 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Silvertree Capital** | [CRM and AI Automation Engineer (Graduate or mid-level)](https://jobseveryhour.com/job/crm-and-ai-automation-engineer-graduate-or-mid-level-silvertree-capital/) | Cape Town, Western Cape, South Africa | — | 2026-12-19 |
 | **Palantir** | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobseveryhour.com/job/forward-deployed-software-engineer-new-grad-commercial-palantir-5/) | Warsaw, Poland | — | 2026-12-18 |
 | **Hedge** | [Software Engineer, New Grad](https://jobseveryhour.com/job/software-engineer-new-grad-hedge/) | San Francisco - In Office | $150K - $180K | 2026-12-18 |
 | **Reachdesk Ltd** | [Junior Business Systems Engineer](https://jobseveryhour.com/job/junior-business-systems-engineer-reachdesk-ltd/) | London, England, United Kingdom | — | 2026-12-18 |
@@ -76,7 +77,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Flatiron Health** | [Associate Research Scientist, Statistical Programming (Contractor)](https://jobseveryhour.com/job/associate-research-scientist-statistical-programming-contrac-flatiron-health/) | Durham office | $52 - $85 an hour | 2026-12-04 |
 | **Astro Mechanica** | [Airframe Build Engineer (Early Career)](https://jobseveryhour.com/job/airframe-build-engineer-early-career-astro-mechanica-2/) | San Francisco | $120K - $130K | 2026-12-04 |
 | **MongoDB** | [Associate Solutions Architect](https://jobseveryhour.com/job/associate-solutions-architect-mongodb/) | Dublin, Ireland | — | 2026-12-04 |
-| **Atlas Systems** | [RP-P1-Junior Software Engineer (FTE)](https://jobseveryhour.com/job/rp-p1-junior-software-engineer-fte-atlas-systems/) | Bengaluru, Karnataka, India | — | 2026-12-04 |
 | **Meyer Distributing** | [Junior Full Stack Developer](https://jobseveryhour.com/job/junior-full-stack-developer-meyer-distributing-2/) | Indianapolis, IN, USA | — | 2026-12-03 |
 | **Forge Biologics** | [Associate Manager, QA Operations - AAV Manufacturing (2nd shift)](https://jobseveryhour.com/job/associate-manager-qa-operations-aav-manufacturing-2nd-shift-forge-biologics-2/) | Columbus, Ohio | — | 2026-12-03 |
 | **Tekion** | [Associate Architect Fullstack](https://jobseveryhour.com/job/associate-architect-fullstack-tekion/) | Bangalore HQ | — | 2026-12-03 |
