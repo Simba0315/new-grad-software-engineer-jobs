@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**718 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
+**716 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -143,7 +143,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Rebel Athletic** | [Junior NetSuite Administrator](https://jobseveryhour.com/job/junior-netsuite-administrator-rebel-athletic/) | Carrollton, TX | $80K - $85K | 2026-11-24 |
 | **Swarmaero** | [Software Engineer, Real-Time Systems (Early Career)](https://jobseveryhour.com/job/software-engineer-real-time-systems-early-career-swarmaero/) | San Francisco | $170K - $220K | 2026-11-24 |
 | **Patrianna** | [Associate Engineering Manager (Payments)](https://jobseveryhour.com/job/associate-engineering-manager-payments-patrianna/) | Ukraine · Remote | — | 2026-11-24 |
-| **Box** | [Junior Customer Success Developer (Front-end)](https://jobseveryhour.com/job/customer-success-developer-front-end-box/) | Warsaw, Poland | — | 2026-11-24 |
 | **Boeing Subsidiaries** | [Associate Software Engineer–Developer](https://jobseveryhour.com/job/associate-software-engineer-developer-boeing-subsidiaries-2/) | USA - El Segundo, CA | $106K - $144K | 2026-11-24 |
 | **Boeing** | [Associate Software Engineer–Developer](https://jobseveryhour.com/job/associate-software-engineer-developer-boeing-2/) | USA - El Segundo, CA | $106K - $144K | 2026-11-24 |
 | **Belay Technologies** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-belay-technologies-8/) | Fort Meade, MD | $70K - $190K | 2026-11-24 |
@@ -310,6 +309,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Braiins** | [Scientific Software Engineer (Junior Rust)](https://jobseveryhour.com/job/rust-developer-for-braiins-os-braiins/) | Braiins | — | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-3/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 | **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-5/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
+| **Peraton** | [Junior Software Engineer (AWS Cloud Services)](https://jobseveryhour.com/job/junior-software-engineer-aws-cloud-services-peraton-7/) | Lanham, MD, US | $66K - $106K | 2026-11-09 |
 
 ## More
 
