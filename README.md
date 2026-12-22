@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**668 open right now · updated 2026-12-22.** The list below shows the 300 newest. Jobs come from
+**669 open right now · updated 2026-12-22.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **ClearScore Technology** | [Backend Engineer (Junior-Mid Level)](https://jobseveryhour.com/job/backend-engineer-junior-mid-level-clearscore-technology/) | London, England, United Kingdom | — | 2026-12-22 |
+| **BLP Digital** | [Junior Project Manager (ERP Automation)](https://jobseveryhour.com/job/junior-project-manager-erp-automation-blp-digital-5/) | Munich | — | 2026-12-22 |
 | **Formlabs** | [Product Engineer, Early Career (Budapest, HU)](https://jobseveryhour.com/job/product-engineer-early-career-budapest-hu-formlabs/) | Budapest, Hungary | — | 2026-12-21 |
 | **Suntech Innovation** | [Junior Backend Engineer (Java), Clio](https://jobseveryhour.com/job/junior-backend-engineer-java-clio-suntech-innovation/) | Ukraine · Remote | — | 2026-12-21 |
 | **European Dynamics** | [Junior Java Web Developer with German](https://jobseveryhour.com/job/junior-java-web-developer-with-german-european-dynamics/) | Thessaloniki, Central Macedonia, Greece · Remote | — | 2026-12-21 |
@@ -278,7 +280,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **DV Trading** | [Graduate Software Engineer (DV Commodities)](https://jobseveryhour.com/job/graduate-software-engineer-dv-commodities-dv-trading-2/) | London | — | 2026-10-12 |
 | **Hastings Direct** | [Junior Test Automation Engineer](https://jobseveryhour.com/job/junior-test-automation-engineer-hastings-direct/) | Bexhill, United Kingdom; Leicester, United Kingdom | — | 2026-10-12 |
 | **Bright Silicon Technologies** | [Embedded Systems Engineer - Early Career](https://jobseveryhour.com/job/embedded-systems-engineer-early-career-bright-silicon-technologies/) | Pleasanton, CA | $110K - $170K | 2026-10-10 |
-| **Zhone Technologies** | [Junior Embedded Software Developer - Network Switch](https://jobseveryhour.com/job/junior-embedded-software-developer-network-switch-zhone-technologies/) | Hanoi, Vietnam | — | 2026-10-09 |
 | **Aurelian** | [Software Engineer (New Grad)](https://jobseveryhour.com/job/software-engineer-new-grad-aurelian/) | Seattle | $100K - $130K | 2026-10-09 |
 | **BDO Belgium** | [Software (ERP) Implementation Junior Consultant (sept. 2027)](https://jobseveryhour.com/job/software-erp-implementation-junior-consultant-sept-2027-bdo-belgium/) | Zaventem, VBR, Belgium | — | 2026-10-08 |
 | **Zameen Media Pvt** | [Junior Architect](https://jobseveryhour.com/job/junior-architect-zameen-media-pvt/) | Lahore, Pakistan | — | 2026-10-08 |
@@ -309,7 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Relling** | [Robotics Software Engineer - New Grad](https://jobseveryhour.com/job/robotics-software-engineer-new-grad-relling/) | San Francisco | — | 2026-10-02 |
 | **Veeva** | [Associate Software Engineer in Test](https://jobseveryhour.com/job/associate-software-engineer-in-test-veeva/) | Canada - Toronto | — | 2026-10-02 |
 | **Fellow Insights** | [Software Engineer - New Grad (2026-2027)](https://jobseveryhour.com/job/software-engineer-new-grad-2026-2027-fellowai/) | Ottawa · Remote | CA$90K - CA$110K | 2026-10-02 |
-| **Camlin Energy** | [Junior Node.js Engineer](https://jobseveryhour.com/job/junior-node-js-engineer-camlin-energy/) | Kraków, Poland | — | 2026-10-02 |
 
 ## More
 
