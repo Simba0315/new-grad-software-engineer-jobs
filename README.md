@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**669 open right now · updated 2026-12-22.** The list below shows the 300 newest. Jobs come from
+**669 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Satispay** | [Associate Engineering Manager](https://jobseveryhour.com/job/associate-engineering-manager-satispay/) | Milan, Italy | €51K - €66K | 2026-12-22 |
 | **ClearScore Technology** | [Backend Engineer (Junior-Mid Level)](https://jobseveryhour.com/job/backend-engineer-junior-mid-level-clearscore-technology/) | London, England, United Kingdom | — | 2026-12-22 |
 | **BLP Digital** | [Junior Project Manager (ERP Automation)](https://jobseveryhour.com/job/junior-project-manager-erp-automation-blp-digital-5/) | Munich | — | 2026-12-22 |
 | **Formlabs** | [Product Engineer, Early Career (Budapest, HU)](https://jobseveryhour.com/job/product-engineer-early-career-budapest-hu-formlabs/) | Budapest, Hungary | — | 2026-12-21 |
@@ -309,7 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Interclypse** | [QA/Tester (Junior)](https://jobseveryhour.com/job/qa-tester-junior-interclypse/) | Annapolis Junction, MD, USA | — | 2026-10-03 |
 | **Relling** | [Robotics Software Engineer - New Grad](https://jobseveryhour.com/job/robotics-software-engineer-new-grad-relling/) | San Francisco | — | 2026-10-02 |
 | **Veeva** | [Associate Software Engineer in Test](https://jobseveryhour.com/job/associate-software-engineer-in-test-veeva/) | Canada - Toronto | — | 2026-10-02 |
-| **Fellow Insights** | [Software Engineer - New Grad (2026-2027)](https://jobseveryhour.com/job/software-engineer-new-grad-2026-2027-fellowai/) | Ottawa · Remote | CA$90K - CA$110K | 2026-10-02 |
 
 ## More
 
