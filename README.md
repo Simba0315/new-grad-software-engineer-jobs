@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**669 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
+**668 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Unison Group** | [Web Developer (Junior -Mid Level)](https://jobseveryhour.com/job/web-developer-junior-mid-level-unison-group/) | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | — | 2026-12-23 |
+| **Shield AI** | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobseveryhour.com/job/engineer-i-software-test-and-automation-new-grad-6218-shield-ai/) | San Diego, CA, US | $77K - $116K | 2026-12-22 |
 | **Satispay** | [Associate Engineering Manager](https://jobseveryhour.com/job/associate-engineering-manager-satispay/) | Milan, Italy | €51K - €66K | 2026-12-22 |
 | **ClearScore Technology** | [Backend Engineer (Junior-Mid Level)](https://jobseveryhour.com/job/backend-engineer-junior-mid-level-clearscore-technology/) | London, England, United Kingdom | — | 2026-12-22 |
 | **BLP Digital** | [Junior Project Manager (ERP Automation)](https://jobseveryhour.com/job/junior-project-manager-erp-automation-blp-digital-5/) | Munich | — | 2026-12-22 |
@@ -91,7 +93,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Forge Biologics** | [Associate Manager, QA Operations - AAV Manufacturing (2nd shift)](https://jobseveryhour.com/job/associate-manager-qa-operations-aav-manufacturing-2nd-shift-forge-biologics-2/) | Columbus, Ohio | — | 2026-12-03 |
 | **Western Governors University** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-western-governors-university/) | Salt Lake City, UT | $74K - $111K | 2026-12-03 |
 | **Alten México** | [2040 Global Safety Performance Engineer JR](https://jobseveryhour.com/job/2040-global-safety-performance-engineer-jr-alten-m-xico/) | Santiago de Querétaro, Querétaro, Mexico | — | 2026-12-03 |
-| **Vitra Health** | [Junior Salesforce & Business Applications Administrator](https://jobseveryhour.com/job/junior-salesforce-business-applications-administrator-vitra-health/) | Braintree, Massachusetts, United States | $70K - $78K | 2026-12-03 |
 | **Devsinc** | [Associate Software Engineer - Data + AI](https://jobseveryhour.com/job/associate-software-engineer-devsinc-3/) | Lahore, Punjab, Pakistan | — | 2026-12-02 |
 | **Red Arch Solutions** | [Jr. Software Engineer](https://jobseveryhour.com/job/jr-software-engineer-red-arch-solutions-2/) | Annapolis Junction, MD | $90K - $105K | 2026-12-02 |
 | **Allwyn UK** | [Associate Security Architect - 9 Months FTC](https://jobseveryhour.com/job/associate-security-architect-allwyn-uk/) | Warrington, England, United Kingdom | — | 2026-12-02 |
@@ -166,7 +167,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **SWJ TECHNOLOGY** | [Junior AI Vision & Automation Engineer – Automotive Manufacturing](https://jobseveryhour.com/job/junior-ai-vision-automation-engineer-automotive-manufacturin-swj-technology/) | Vance, AL | — | 2026-11-20 |
 | **Tenthpin** | [SAP EWM Junior Consultant](https://jobseveryhour.com/job/sap-ewm-junior-consultant-tenthpin/) | Greater London, England, United Kingdom · Remote | — |  |
 | **Davies** | [Associate - .NET](https://jobseveryhour.com/job/associate-net-davies/) | Viman Nagar – Pune, Maharashtra | — |  |
-| **Logan A** | [Junior Business Systems & Automation Developer](https://jobseveryhour.com/job/junior-business-systems-automation-developer-logan-a/) | Vandalia, Ohio, United States | $70K | 2026-11-19 |
 | **Formlabs** | [Embedded Software Engineer - Entry Level](https://jobseveryhour.com/job/embedded-software-engineer-entry-level-formlabs-2/) | Boston, MA | $110K - $140K | 2026-11-19 |
 | **Peraton** | [Junior Tool Support Software Engineer](https://jobseveryhour.com/job/junior-tool-support-software-engineer-peraton/) | Annapolis Junction, MD, US | $135K - $216K | 2026-11-19 |
 | **Dewberry** | [Entry Level Architect](https://jobseveryhour.com/job/entry-level-architect-dewberry/) | Danville, VA, US | $66K - $68K | 2026-11-19 |
