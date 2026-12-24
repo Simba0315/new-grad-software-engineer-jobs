@@ -1,5 +1,5 @@
 {
- "title": "New Grad and Entry-Level Software Engineer Jobs (updated daily)",
+ "title": "New Grad and Entry-Level Software Engineer Jobs 2027 (updated daily)",
  "intro": "Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.",
  "feed": "https://jobseveryhour.com/api/v1/lists/new-grad-software-engineer.json",
  "page": "https://jobseveryhour.com/categories/software-development/entry-level/",
@@ -41,5 +41,83 @@
    "https://jobseveryhour.com/with-salary/"
   ]
  ],
- "repo": "Simba0315/new-grad-software-engineer-jobs"
+ "repo": "Simba0315/new-grad-software-engineer-jobs",
+ "fields": [
+  [
+   "AI, machine learning and data",
+   "machine learning|\\bml\\b|\\bai\\b|artificial intelligence|deep learning|data|analytics|computer vision|\\bnlp\\b|\\bllm\\b|research scien|applied scien|quant|reinforcement"
+  ],
+  [
+   "Embedded, firmware and hardware",
+   "embedded|firmware|hardware|fpga|asic|robot|controls?\\b"
+  ],
+  [
+   "Cloud, DevOps and security",
+   "devops|cloud|platform|reliability|\\bsre\\b|infrastructure|security|cyber|network"
+  ],
+  [
+   "Web and mobile",
+   "full[- ]?stack|front[- ]?end|web|mobile|ios\\b|android|react"
+  ]
+ ],
+ "rest": "Software engineering",
+ "countries": [
+  [
+   "United States",
+   [
+    "United States"
+   ]
+  ],
+  [
+   "Canada",
+   [
+    "Canada"
+   ]
+  ],
+  [
+   "United Kingdom",
+   [
+    "United Kingdom"
+   ]
+  ],
+  [
+   "Europe",
+   [
+    "Germany",
+    "France",
+    "Ireland",
+    "Netherlands",
+    "Spain",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Switzerland",
+    "Austria",
+    "Italy",
+    "Denmark",
+    "Norway",
+    "Finland",
+    "Belgium",
+    "Czechia",
+    "Romania",
+    "Ukraine",
+    "Estonia",
+    "Lithuania",
+    "Greece",
+    "Bulgaria",
+    "Hungary",
+    "Serbia",
+    "Latvia",
+    "Cyprus",
+    "Montenegro",
+    "Moldova"
+   ]
+  ],
+  [
+   "India",
+   [
+    "India"
+   ]
+  ]
+ ]
 }
