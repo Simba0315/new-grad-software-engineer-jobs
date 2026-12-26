@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**686 open · 588 of the newest below · updated December 26, 2026**
+**685 open · 587 of the newest below · updated December 26, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -20,7 +20,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | [Software engineering: United States](#software-engineering-united-states) | 225 |
 | [Canada](#canada) | 21 |
 | [United Kingdom](#united-kingdom) | 36 |
-| [Europe](#europe) | 81 |
+| [Europe](#europe) | 80 |
 | [India](#india) | 20 |
 | [Other countries](#other-countries) | 121 |
 
@@ -116,9 +116,9 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Millennial Software Solutions** | [Full Stack Developer Junior-Mid](https://jobseveryhour.com/job/full-stack-developer-junior-mid-millennial-software-solutions/) | Chantilly, VA, USA | $80K - $140K | Nov 17 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4631062" rel="nofollow">Apply</a> |
 | **Millennial Software Solutions** | [Entry Level Full Stack Developer- $65K-$116K + 15% 401k](https://jobseveryhour.com/job/entry-level-full-stack-developer-65k-116k-15-401k-millennial-software-solutions/) | Chantilly, VA, USA | $65K - $116K | Nov 17 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507528" rel="nofollow">Apply</a> |
 | **Affirm** | [Analyst, Early Career (Full Stack)](https://jobseveryhour.com/job/analyst-early-career-full-stack-affirm/) | New York, New York, United States; San Francisco, California, United States | $115K | Oct 21 | <a href="https://job-boards.greenhouse.io/affirm/jobs/8039471003" rel="nofollow">Apply</a> |
+| **Hartz Mountain** | [Junior Full Stack Developer](https://jobseveryhour.com/job/junior-full-stack-developer-hartz-mountain/) | Secaucus, NJ, USA | $84K - $105K | Oct 15 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4525589" rel="nofollow">Apply</a> |
 | **Flexi Software** | [Junior Full-Stack Software Engineer](https://jobseveryhour.com/job/junior-full-stack-software-engineer-flexi-software/) | Atlanta, GA, USA | — | Oct 15 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589460" rel="nofollow">Apply</a> |
 | **Flexi** | [Junior Full-Stack Software Engineer](https://jobseveryhour.com/job/junior-full-stack-software-engineer-flexi/) | Atlanta, GA, USA | — | Oct 15 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589460" rel="nofollow">Apply</a> |
-| **Hartz Mountain** | [Junior Full Stack Developer](https://jobseveryhour.com/job/junior-full-stack-developer-hartz-mountain/) | Secaucus, NJ, USA | $84K - $105K | Oct 15 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4525589" rel="nofollow">Apply</a> |
 | **SpruceID** | [Full-Stack Software Engineer (New Grad) – Remote](https://jobseveryhour.com/job/full-stack-software-engineer-new-grad-remote-spruceid/) | United States · Remote | $110K - $140K | Oct 7 | <a href="https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e" rel="nofollow">Apply</a> |
 | **REI Systems** | [Associate Software Engineer - Java full stack](https://jobseveryhour.com/job/associate-software-engineer-java-full-stack-rei-systems/) | Sterling, VA, US | $77K - $93K | Nov 25 | <a href="https://careers-reisystems.icims.com/jobs/3511/associate-software-engineer--java-full-stack/job" rel="nofollow">Apply</a> |
 | **Tommy Bahama** | [Associate Web Producer](https://jobseveryhour.com/job/associate-web-producer-tommy-bahama/) | Corporate - Seattle, WA | $26 - $39 an hour | Nov 11 | <a href="https://oxford.wd5.myworkdayjobs.com/TommyBahamaUS/job/Corporate---SeattleWA/Associate-Web-Producer_R49078" rel="nofollow">Apply</a> |
@@ -210,8 +210,8 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **On Point** | [Product & Project Engineer - Entry Level (Big Game Steel, Wisconsin Based)](https://jobseveryhour.com/job/product-project-engineer-entry-level-wisconsin-based-on-point/) | Remote (WI, US) | — | Nov 5 | <a href="https://ats.rippling.com/on-point-holdings-llc/jobs/a121e8e4-f070-43cf-9afe-365005738aec" rel="nofollow">Apply</a> |
 | **Catface** | [Associate Concept Artist - Merch](https://jobseveryhour.com/job/associate-concept-artist-merch-catface/) | Austin, Texas, United States | $60K - $70K | Nov 5 | <a href="https://catface.bamboohr.com/careers/216" rel="nofollow">Apply</a> |
 | **Verkada** | [Backend Software Engineer - University Graduate 2027](https://jobseveryhour.com/job/backend-software-engineer-university-graduate-2027-verkada/) | San Mateo, CA United States | $120K - $140K | Nov 2 | <a href="https://job-boards.greenhouse.io/verkada/jobs/5280545007" rel="nofollow">Apply</a> |
-| **Leidos** | [Junior Integration Engineer](https://jobseveryhour.com/job/junior-integration-engineer-leidos/) | Huntsville, AL | $70K - $126K | Oct 30 | <a href="https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Junior-Integration-Engineer_R-00195899" rel="nofollow">Apply</a> |
 | **The Bison Group** | [Open Source Analyst, Junior](https://jobseveryhour.com/job/open-source-analyst-junior-the-bison/) | Quantico, VA, USA | $60K - $75K | Oct 30 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4629881" rel="nofollow">Apply</a> |
+| **Leidos** | [Junior Integration Engineer](https://jobseveryhour.com/job/junior-integration-engineer-leidos/) | Huntsville, AL | $70K - $126K | Oct 30 | <a href="https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Junior-Integration-Engineer_R-00195899" rel="nofollow">Apply</a> |
 | **Torch Technologies** | [Jr. Modeling & Simulation Orchestration/Kubernetes Engineer](https://jobseveryhour.com/job/jr-modeling-simulation-orchestration-kubernetes-engineer-torch-technologies/) | Huntsville, AL | — | Oct 28 | <a href="https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Jr-Modeling---Simulation-Orchestration-Kubernetes-Engineer_R2121" rel="nofollow">Apply</a> |
 | **SambaNova** | [Runtime Engineer - New Grad](https://jobseveryhour.com/job/runtime-engineer-new-grad-sambanova/) | Austin, Texas, United States; San Jose, California, United States | $131K - $196K | Oct 27 | <a href="https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004" rel="nofollow">Apply</a> |
 | **SambaNova** | [Compiler Engineer - New Grad](https://jobseveryhour.com/job/compiler-engineer-new-grad-sambanova/) | Austin, Texas, United States; San Jose, California, United States | $131K - $197K | Oct 27 | <a href="https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004" rel="nofollow">Apply</a> |
@@ -509,7 +509,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **BDO Belgium** | [Software (ERP) Implementation Junior Consultant (sept. 2027)](https://jobseveryhour.com/job/software-erp-implementation-junior-consultant-sept-2027-bdo-belgium/) | Zaventem, VBR, Belgium | — | Oct 8 | <a href="https://careers-bdobelgium.icims.com/jobs/2139/software-%28erp%29-implementation-junior-consultant-%28sept.-2027%29/job" rel="nofollow">Apply</a> |
 | **Vespa.ai** | [Software Engineer - Recent Graduate](https://jobseveryhour.com/job/software-engineer-recent-graduate-vespa-ai/) | Trondheim, Norway | — | Sep 9 | <a href="https://vespaai.bamboohr.com/careers/46" rel="nofollow">Apply</a> |
 | **Analog Devices** | [FY27 Software Engineering Graduate Opportunities](https://jobseveryhour.com/job/fy27-software-engineering-graduate-opportunities-analog-devices/) | Limerick, Ireland; Cork, Ireland; Dublin, Ireland | — | Sep 6 | <a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/Ireland-Limerick/FY27-Software-Engineering-Graduate-Opportunities_R265823" rel="nofollow">Apply</a> |
-| **Cisco** | [Graduate Software Engineer](https://jobseveryhour.com/job/graduate-software-engineer-cisco/) | Galway, Ireland | — | Sep 2 | <a href="https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Graduate-Software-Engineer_2024624" rel="nofollow">Apply</a> |
 | **Stripe** | [Software Engineer, New Grad - Frontend](https://jobseveryhour.com/job/software-engineer-new-grad-frontend-stripe/) | Barcelona | — | Aug 31 | <a href="https://stripe.com/jobs/search?gh_jid=8130927" rel="nofollow">Apply</a> |
 | **Mondelez International** | [Junior Regional Manufacturing Systems & SAP Specialist (F/M/X)](https://jobseveryhour.com/job/junior-regional-manufacturing-systems-sap-specialist-f-m-x-mondelez-international/) | Warsaw, Poland; Plant - Wroclaw, Poland | — | Aug 19 | <a href="https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Warsaw-Poland/Junior-Regional-Manufacturing-Systems---SAP-Specialist_R-170262-1" rel="nofollow">Apply</a> |
 | **FeverUp** | [Graduate Software Engineer](https://jobseveryhour.com/job/graduate-software-engineer-feverup/) | Spain | — | Aug 13 | <a href="https://job-boards.eu.greenhouse.io/feverup/jobs/4951979101" rel="nofollow">Apply</a> |
