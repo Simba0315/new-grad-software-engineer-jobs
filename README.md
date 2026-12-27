@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**685 open · 587 of the newest below · updated December 27, 2026**
+**684 open · 586 of the newest below · updated December 27, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -17,7 +17,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | [Embedded, firmware and hardware: United States](#embedded-firmware-and-hardware-united-states) | 20 |
 | [Cloud, DevOps and security: United States](#cloud-devops-and-security-united-states) | 21 |
 | [Web and mobile: United States](#web-and-mobile-united-states) | 28 |
-| [Software engineering: United States](#software-engineering-united-states) | 225 |
+| [Software engineering: United States](#software-engineering-united-states) | 224 |
 | [Canada](#canada) | 21 |
 | [United Kingdom](#united-kingdom) | 36 |
 | [Europe](#europe) | 80 |
@@ -147,7 +147,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Boeing** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-boeing-7/) | Maryland Heights, Missouri, United States · and 6 more | $82K - $92K | Dec 18 | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323-1" rel="nofollow">Apply</a> |
 | **World Class Industries** | [Associate Software Developer](https://jobseveryhour.com/job/associate-software-developer-world-class-industries/) | Hiawatha, IA, USA | — | Dec 17 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740646" rel="nofollow">Apply</a> |
 | **Engrain** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-engrain/) | Engrain HQ, Greenwood Village, CO, USA | $70K - $80K | Dec 16 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474" rel="nofollow">Apply</a> |
-| **BCBST** | [Associate Software Engineer II](https://jobseveryhour.com/job/associate-software-engineer-ii-bcbst-2/) | Remote, Chattanooga, TN | — | Dec 17 | <a href="https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-52243" rel="nofollow">Apply</a> |
 | **First American’s** | [Associate Business Systems Analyst (Remote)](https://jobseveryhour.com/job/associate-business-systems-analyst-remote-first-american-s/) | Remote, California, United States | $26.88 - $35.82 an hour | Dec 17 | <a href="https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-California-Remote/Associate-Business-Systems-Analyst--Remote-_R059930-1" rel="nofollow">Apply</a> |
 | **Immersion Consulting** | [ANALYST (Jr Software Engineer)](https://jobseveryhour.com/job/analyst-jr-software-engineer-immersion-consulting/) | Annapolis, MD, USA | — | Dec 16 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154" rel="nofollow">Apply</a> |
 | **Decision Technologies** | [Junior Quality Assurance Analyst](https://jobseveryhour.com/job/junior-quality-assurance-analyst-decision-technologies/) | Austin, TX | $70K - $80K | Dec 16 | <a href="https://ats.rippling.com/decision-technologies-inc/jobs/de57b3f5-93fc-47e4-b1b0-b3fdf975e519" rel="nofollow">Apply</a> |
