@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**685 open · 587 of the newest below · updated December 28, 2026**
+**681 open · 583 of the newest below · updated December 28, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -17,11 +17,11 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | [Embedded, firmware and hardware: United States](#embedded-firmware-and-hardware-united-states) | 20 |
 | [Cloud, DevOps and security: United States](#cloud-devops-and-security-united-states) | 21 |
 | [Web and mobile: United States](#web-and-mobile-united-states) | 28 |
-| [Software engineering: United States](#software-engineering-united-states) | 225 |
+| [Software engineering: United States](#software-engineering-united-states) | 221 |
 | [Canada](#canada) | 21 |
 | [United Kingdom](#united-kingdom) | 37 |
-| [Europe](#europe) | 80 |
-| [India](#india) | 19 |
+| [Europe](#europe) | 79 |
+| [India](#india) | 20 |
 | [Other countries](#other-countries) | 121 |
 
 ## AI, machine learning and data: United States
@@ -140,7 +140,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| **Aretum** | [Junior Software QA Tester - Contingent](https://jobseveryhour.com/job/junior-software-qa-tester-contingent-aretum/) | McLean, Virginia, United States · Remote | $80K - $110K | Dec 24 | <a href="https://apply.workable.com/j/28FBA4E8D6" rel="nofollow">Apply</a> |
 | **Precise Software Solutions** | [Junior Software Developer](https://jobseveryhour.com/job/junior-software-developer-precise-software-solutions/) | Rockville, MD, USA | — | Dec 22 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4349407" rel="nofollow">Apply</a> |
 | **Shield AI** | [Engineer I, Software Test and Automation - New Grad](https://jobseveryhour.com/job/engineer-i-software-test-and-automation-new-grad-6218-shield-ai/) | San Diego, CA, US | $77K - $116K | Dec 22 | <a href="https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d" rel="nofollow">Apply</a> |
 | **Hedge Specialty** | [Software Engineer, New Grad](https://jobseveryhour.com/job/software-engineer-new-grad-hedge/) | San Francisco | $150K - $180K | Dec 18 | <a href="https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc" rel="nofollow">Apply</a> |
@@ -151,7 +150,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Immersion Consulting** | [ANALYST (Jr Software Engineer)](https://jobseveryhour.com/job/analyst-jr-software-engineer-immersion-consulting/) | Annapolis, MD, USA | — | Dec 16 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154" rel="nofollow">Apply</a> |
 | **Decision Technologies** | [Junior Quality Assurance Analyst](https://jobseveryhour.com/job/junior-quality-assurance-analyst-decision-technologies/) | Austin, TX | $70K - $80K | Dec 16 | <a href="https://ats.rippling.com/decision-technologies-inc/jobs/de57b3f5-93fc-47e4-b1b0-b3fdf975e519" rel="nofollow">Apply</a> |
 | **Replimune** | [Associate II, QA Operations](https://jobseveryhour.com/job/associate-ii-qa-operations-replimune/) | Framingham, MA | $82K - $106K | Dec 16 | <a href="https://jobs.ashbyhq.com/replimune/1f078ab8-1cc6-4215-8e4d-96e10fec9696" rel="nofollow">Apply</a> |
-| **Foxconn Industrial Internet** | [Jr. Product Engineer - NPI Manufacturing](https://jobseveryhour.com/job/product-engineer-i-pe-i-npi-manufacturing-foxconn-industrial-internet-fii/) | Sunnyvale, CA | $75K - $85K | Dec 16 | <a href="https://foxconnassemblyllc.applytojob.com/apply/B8QuCLMuMN/Jr-Product-Engineer-NPI-Manufacturing" rel="nofollow">Apply</a> |
 | **Boeing** | [Associate Support Integration Specialist](https://jobseveryhour.com/job/associate-support-integration-specialist-boeing/) | Fort Walton Beach, Florida, United States | $76K - $104K | Dec 16 | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Fort-Walton-Beach-FL/Associate-Support-Integration-Specialist_JR2026529578" rel="nofollow">Apply</a> |
 | **Shield AI** | [Junior 3D Graphics Software Engineer - KS](https://jobseveryhour.com/job/junior-3d-graphics-software-engineer-ks-shield-ai/) | Overland Park, KS, US | $109K - $151K | Dec 15 | <a href="https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a" rel="nofollow">Apply</a> |
 | **Roblox** | [(2027) Engine Software Engineer, Early Career](https://jobseveryhour.com/job/2027-engine-software-engineer-early-career-roblox/) | San Mateo, CA, United States | $153K | Dec 15 | <a href="https://careers.roblox.com/jobs/8435831?gh_jid=8435831" rel="nofollow">Apply</a> |
@@ -204,7 +202,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Pura** | [Software Engineer (Junior / Mid-Level)](https://jobseveryhour.com/job/software-engineer-junior-mid-level-pura/) | Pleasant Grove, UT | — | Nov 12 | <a href="https://pura.applytojob.com/apply/SR5aHx6pwl/Software-Engineer-Junior-MidLevel" rel="nofollow">Apply</a> |
 | **Self Financial** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-self-financial/) | Austin, TX | $105K - $130K | Nov 11 | <a href="https://job-boards.greenhouse.io/selffinancial/jobs/6255478004" rel="nofollow">Apply</a> |
 | **GlobalFoundries** | [Silicon Photonics Technology Development & Integration Engineer (2027 New College Graduate)](https://jobseveryhour.com/job/silicon-photonics-technology-development-integration-enginee-globalfoundries/) | Malta, NY | $58K - $101K | Nov 11 | <a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Technology-Development---Integration-Engineer--2027-New-College-Graduate-_JR-2604303" rel="nofollow">Apply</a> |
-| **Nor-Cal Controls ES** | [Automation Engineering Trainee](https://jobseveryhour.com/job/automation-engineering-trainee-nor-cal-controls-es/) | El Dorado Hills, California, United States | $23 - $25 an hour | Nov 11 | <a href="https://norcalcontrols.bamboohr.com/careers/221" rel="nofollow">Apply</a> |
 | **Philadelphia Corporation for Aging** | [Junior Software Developer](https://jobseveryhour.com/job/junior-software-developer-philadelphia-corporation-for-aging/) | Philadelphia, PA, USA | $60K | Nov 10 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019" rel="nofollow">Apply</a> |
 | **Credence** | [Junior SAP ABAP Developer](https://jobseveryhour.com/job/junior-sap-abap-developer-credence/) | McLean, Virginia, United States | $100K - $130K | Nov 9 | <a href="https://apply.workable.com/j/207F2F6631" rel="nofollow">Apply</a> |
 | **Navitas Business Consulting** | [26-1140: Junior Solutions Architect - Herndon, VA](https://jobseveryhour.com/job/26-1140-solutions-architect-herndon-va-navitas-business-consulting/) | Herndon, VA | $100K - $160K | Nov 6 | <a href="https://navitas.applytojob.com/apply/h2BxUhzikd/261140-Junior-Solutions-Architect-Herndon-VA" rel="nofollow">Apply</a> |
@@ -277,7 +274,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **General Dynamics Mission Systems** | [Software Engineer – Entry Level](https://jobseveryhour.com/job/software-engineer-entry-level-general-dynamics-mission-systems-3/) | Manassas, VA, US · Remote · and 2 more | $76K - $84K | Oct 26 | <a href="https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job" rel="nofollow">Apply</a> |
 | **Northrop Grumman** | [Associate Software Engineer / Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-software-engineer-northrop-grumman/) | Huntsville, AL | $73K - $109K | Oct 26 | <a href="https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/Associate-Software-Engineer---Software-Engineer_R10257599" rel="nofollow">Apply</a> |
 | **Michael Kors** | [Associate 3D Designer, Hard Surface](https://jobseveryhour.com/job/associate-3d-designer-hard-surface-michael-kors/) | NY Metro Area, United States | $75K - $85K | Oct 21 | <a href="https://capri.wd1.myworkdayjobs.com/Michael_Kors/job/NY-Metro-Area/Associate-3D-Designer--Hard-Surface_R_787270-1" rel="nofollow">Apply</a> |
-| **Weekday AI** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-weekday-ai/) | United States · Remote | — | Oct 19 | <a href="https://apply.workable.com/j/6BB5CCCA21" rel="nofollow">Apply</a> |
 | **GlobalFoundries** | [3D Heterogeneous Integration Engineer (2026 New College Graduate)](https://jobseveryhour.com/job/3d-heterogeneous-integration-engineer-2026-new-college-gradu-globalfoundries/) | Malta, NY | $65K - $146K | Oct 19 | <a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/XMLNAME-3D-Heterogeneous-Integration-Design-Enablement-Engineer--2025-New-College-Graduate-_JR-2501678" rel="nofollow">Apply</a> |
 | **Frontier Technology** | [Associate Software Developer – Transitioning Navy Service Members](https://jobseveryhour.com/job/associate-software-developer-transitioning-navy-service-memb-frontier-technology/) | Norfolk, VA, US | — | Oct 6 | <a href="https://careers-ftidefense.icims.com/jobs/7097/associate-software-developer-%e2%80%93-transitioning-navy-service-members/job" rel="nofollow">Apply</a> |
 | **Frontier Technology** | [Associate Software Developer – Early Career / Student Talent](https://jobseveryhour.com/job/associate-software-developer-early-career-student-talent-frontier-technology/) | Norfolk, VA, US | — | Oct 6 | <a href="https://careers-ftidefense.icims.com/jobs/7096/associate-software-developer-%e2%80%93-early-career---student-talent/job" rel="nofollow">Apply</a> |
@@ -401,11 +397,11 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | **ClearScore Technology** | [Backend Engineer (Junior-Mid Level)](https://jobseveryhour.com/job/backend-engineer-junior-mid-level-clearscore-technology/) | London, England, United Kingdom | — | Dec 22 | <a href="https://job-boards.eu.greenhouse.io/clearscoretechnologylimited/jobs/5086863101" rel="nofollow">Apply</a> |
-| **Reachdesk** | [Junior Business Systems Engineer](https://jobseveryhour.com/job/junior-business-systems-engineer-reachdesk-ltd/) | London, England, United Kingdom | — | Dec 18 | <a href="https://job-boards.eu.greenhouse.io/reachdesk/jobs/5084855101" rel="nofollow">Apply</a> |
 | **DAZN** | [Junior CRM Manager](https://jobseveryhour.com/job/crm-executive-dazn/) | London | — |  | <a href="https://careers.dazn.com/en/postings/99c7a5df-fbb3-4975-9c7e-c7825fb5aae1" rel="nofollow">Apply</a> |
 | **Vista Group** | [Junior QA Test Engineer](https://jobseveryhour.com/job/junior-qa-test-engineer-vista-group/) | London, England, United Kingdom | — | Dec 15 | <a href="https://apply.workable.com/j/CE119AACD1" rel="nofollow">Apply</a> |
 | **RTX** | [Graduate Embedded Software Engineer (GDP - September 2027 Start)](https://jobseveryhour.com/job/graduate-embedded-software-engineer-gdp-september-2027-start-rtx/) | harlow, Essex, United Kingdom | £35K | Dec 14 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Harlow-Essex/Graduate-Embedded-Software-Engineer--GDP---September-2027-Start-_01891472" rel="nofollow">Apply</a> |
 | **GitLab** | [Associate Backend Engineer](https://jobseveryhour.com/job/associate-backend-engineer-gitlab/) | Remote, United Kingdom | — | Dec 8 | <a href="https://job-boards.greenhouse.io/gitlab/jobs/8955474002" rel="nofollow">Apply</a> |
+| **RTX** | [Graduate Software Engineer](https://jobseveryhour.com/job/graduate-software-engineer-rtx/) | malvern, Worcestershire, United Kingdom | — | Dec 2 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Malvern-Worcestershire/Graduate-Software-Engineer_01889729" rel="nofollow">Apply</a> |
 | **Allwyn UK** | [Associate Security Architect - 9 Months FTC](https://jobseveryhour.com/job/associate-security-architect-allwyn-uk/) | Warrington, England, United Kingdom | — | Dec 2 | <a href="https://apply.workable.com/j/8F4E0C5FC2" rel="nofollow">Apply</a> |
 | **Freetrade** | [Junior iOS Engineer](https://jobseveryhour.com/job/junior-ios-engineer-freetrade/) | London | £40K - £50K | Nov 25 | <a href="https://jobs.ashbyhq.com/freetrade/a9d99b17-bd4f-4151-bd36-b269e718bbc8" rel="nofollow">Apply</a> |
 | **ProfileTree** | [Entry Level Web Developer (WordPress)](https://jobseveryhour.com/job/entry-level-web-developer-wordpress-profiletree/) | Belfast, County Antrim, United Kingdom | — | Nov 23 | <a href="https://profiletree.bamboohr.com/careers/92" rel="nofollow">Apply</a> |
@@ -517,7 +513,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Harmattan AI** | [Junior Robotics Automation Engineer](https://jobseveryhour.com/job/junior-robotics-automation-engineer-harmattan-ai/) | Orly, France | — | Jul 29 | <a href="https://jobs.ashbyhq.com/harmattan-ai/c5975afd-c1a8-4fdb-803b-e0fcb19a31b7" rel="nofollow">Apply</a> |
 | **IT8** | [Junior PLC Programmer](https://jobseveryhour.com/job/junior-plc-programmer-it8/) | Almussafes, Valencia, Spain | — | May 13 | <a href="https://it8.bamboohr.com/careers/50" rel="nofollow">Apply</a> |
 | **statworx** | [Trainee Software Engineer (m/w/d)](https://jobseveryhour.com/job/trainee-software-engineer-m-w-d-statworx/) | Frankfurt am Main | — | May 5 | <a href="https://statworx.jobs.personio.de/job/2624798?language=en" rel="nofollow">Apply</a> |
-| **Teads** | [Software Engineer Assistant - Apprenticeship](https://jobseveryhour.com/job/software-engineer-assistant-apprenticeship-teads/) | Montpellier, France | — | Apr 27 | <a href="https://job-boards.eu.greenhouse.io/teads1/jobs/4847000101" rel="nofollow">Apply</a> |
 | **SAP Fioneer** | [SAP Junior Developer (m/f/d)](https://jobseveryhour.com/job/sap-junior-developer-m-f-d-sap-fioneer/) | Frankfurt, Hessen, Germany | — | Mar 17 | <a href="https://apply.workable.com/j/B15C6CF7D2" rel="nofollow">Apply</a> |
 | **Blockstream** | [Junior Solutions Architect](https://jobseveryhour.com/job/junior-solutions-architect-blockstream/) | Lugano, Switzerland | — | Feb 10 | <a href="https://jobs.ashbyhq.com/blockstream/4b0ce32c-7523-4954-ab07-80d7eb40a67f" rel="nofollow">Apply</a> |
 | **Steadforce** | [Junior Software Engineer specializing in Project Management (m/f/d)](https://jobseveryhour.com/job/junior-software-engineer-specializing-in-project-management-steadforce/) | München | — | Feb 9 | <a href="https://steadforce.jobs.personio.de/job/2523278?language=en" rel="nofollow">Apply</a> |
@@ -531,6 +526,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Docyt** | [Associate Product Engineer](https://jobseveryhour.com/job/associate-product-engineer-docyt/) | Noida, Uttar Pradesh, India | — | Dec 28 | <a href="https://apply.workable.com/j/0CC23F9D8E" rel="nofollow">Apply</a> |
 | **Cisco** | [Junior Software Engineer – System QA](https://jobseveryhour.com/job/junior-software-engineer-system-qa-cisco/) | Bangalore, India | — | Dec 9 | <a href="https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032491-1" rel="nofollow">Apply</a> |
 | **Dekoit** | [Junior Web developer (Back-end)](https://jobseveryhour.com/job/junior-web-developer-back-end-dekoit/) | Chennai, Tamil Nadu, India | — |  | <a href="https://dekoit.hire.trakstar.com/jobs/fk0hopi/" rel="nofollow">Apply</a> |
 | **First Advantage** | [Associate Software QA Engineer](https://jobseveryhour.com/job/associate-software-qa-engineer-first-advantage/) | Bangalore, ITPL Bangalore, India | — |  | <a href="https://firstadvantage.applytojob.com/apply/qgEHXnZTt9/Associate-Software-QA-Engineer" rel="nofollow">Apply</a> |
