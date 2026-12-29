@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**682 open · 585 of the newest below · updated December 29, 2026**
+**681 open · 584 of the newest below · updated December 29, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,11 +13,11 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [AI, machine learning and data: United States](#ai-machine-learning-and-data-united-states) | 15 |
+| [AI, machine learning and data: United States](#ai-machine-learning-and-data-united-states) | 16 |
 | [Embedded, firmware and hardware: United States](#embedded-firmware-and-hardware-united-states) | 20 |
 | [Cloud, DevOps and security: United States](#cloud-devops-and-security-united-states) | 21 |
 | [Web and mobile: United States](#web-and-mobile-united-states) | 28 |
-| [Software engineering: United States](#software-engineering-united-states) | 221 |
+| [Software engineering: United States](#software-engineering-united-states) | 219 |
 | [Canada](#canada) | 21 |
 | [United Kingdom](#united-kingdom) | 38 |
 | [Europe](#europe) | 79 |
@@ -28,6 +28,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Treatspace** | [Associate Full-Stack Product Engineer (AI-Forward)](https://jobseveryhour.com/job/associate-full-stack-product-engineer-ai-forward-treatspace/) | Pittsburgh, PA | — | Dec 28 | <a href="https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward" rel="nofollow">Apply</a> |
 | **Cognitiv** | [Software Engineer, ML Infrastructure (New Grad 2027)](https://jobseveryhour.com/job/machine-learning-engineer-features-new-grad-2027-cognitiv/) | San Mateo, CA | $145K - $175K | Dec 23 | <a href="https://job-boards.greenhouse.io/cognitiv/jobs/4567394009" rel="nofollow">Apply</a> |
 | **Evio** | [Associate AI Software Engineer](https://jobseveryhour.com/job/associate-ai-software-engineer-evio/) | Remote, United States | $85K - $100K | Dec 17 | <a href="https://job-boards.greenhouse.io/evio/jobs/4765515005" rel="nofollow">Apply</a> |
 | **Flatiron Health** | [Associate Research Scientist, Statistical Programming (Contractor)](https://jobseveryhour.com/job/associate-research-scientist-statistical-programming-contrac-flatiron-health/) | Durham office, United States | $52 - $85 an hour | Dec 4 | <a href="https://flatiron.com/careers/open-positions/job?gh_jid=8429475" rel="nofollow">Apply</a> |
@@ -150,7 +151,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Immersion Consulting** | [ANALYST (Jr Software Engineer)](https://jobseveryhour.com/job/analyst-jr-software-engineer-immersion-consulting/) | Annapolis, MD, USA | — | Dec 16 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154" rel="nofollow">Apply</a> |
 | **Decision Technologies** | [Junior Quality Assurance Analyst](https://jobseveryhour.com/job/junior-quality-assurance-analyst-decision-technologies/) | Austin, TX | $70K - $80K | Dec 16 | <a href="https://ats.rippling.com/decision-technologies-inc/jobs/de57b3f5-93fc-47e4-b1b0-b3fdf975e519" rel="nofollow">Apply</a> |
 | **Replimune** | [Associate II, QA Operations](https://jobseveryhour.com/job/associate-ii-qa-operations-replimune/) | Framingham, MA | $82K - $106K | Dec 16 | <a href="https://jobs.ashbyhq.com/replimune/1f078ab8-1cc6-4215-8e4d-96e10fec9696" rel="nofollow">Apply</a> |
-| **Foxconn Industrial Internet** | [Jr. Product Engineer - NPI Manufacturing](https://jobseveryhour.com/job/product-engineer-i-pe-i-npi-manufacturing-foxconn-industrial-internet-fii/) | Sunnyvale, CA | $75K - $85K | Dec 16 | <a href="https://foxconnassemblyllc.applytojob.com/apply/B8QuCLMuMN/Jr-Product-Engineer-NPI-Manufacturing" rel="nofollow">Apply</a> |
 | **Boeing** | [Associate Support Integration Specialist](https://jobseveryhour.com/job/associate-support-integration-specialist-boeing/) | Fort Walton Beach, Florida, United States | $76K - $104K | Dec 16 | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Fort-Walton-Beach-FL/Associate-Support-Integration-Specialist_JR2026529578" rel="nofollow">Apply</a> |
 | **Shield AI** | [Junior 3D Graphics Software Engineer - KS](https://jobseveryhour.com/job/junior-3d-graphics-software-engineer-ks-shield-ai/) | Overland Park, KS, US | $109K - $151K | Dec 15 | <a href="https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a" rel="nofollow">Apply</a> |
 | **Roblox** | [(2027) Engine Software Engineer, Early Career](https://jobseveryhour.com/job/2027-engine-software-engineer-early-career-roblox/) | San Mateo, CA, United States | $153K | Dec 15 | <a href="https://careers.roblox.com/jobs/8435831?gh_jid=8435831" rel="nofollow">Apply</a> |
@@ -220,7 +220,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Ascend Analytics** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-ascend-analytics/) | Boulder, Colorado, United States | $78K - $91K | Oct 15 | <a href="https://ascendanalytics.bamboohr.com/careers/42" rel="nofollow">Apply</a> |
 | **ASR International** | [Junior Software Developer](https://jobseveryhour.com/job/junior-software-developer-asr-international/) | Hauppauge, NY | — | Oct 13 | <a href="https://asrinternationalcorp.applytojob.com/apply/E1mAsCvu98/Junior-Software-Developer" rel="nofollow">Apply</a> |
 | **Aurelian** | [Software Engineer (New Grad)](https://jobseveryhour.com/job/software-engineer-new-grad-aurelian/) | Seattle | $100K - $130K | Oct 9 | <a href="https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e" rel="nofollow">Apply</a> |
-| **First Community Bank** | [Programmer Trainee](https://jobseveryhour.com/job/programmer-trainee-first-community-bank/) | Bluefield, VA, USA | $20 - $30 an hour | Oct 8 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4570233" rel="nofollow">Apply</a> |
+| **First Community Bank** | [Programmer Trainee](https://jobseveryhour.com/job/programmer-trainee-first-community-bank/) | Bluefield, VA, USA | $20.21 - $30.32 an hour | Oct 8 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4570233" rel="nofollow">Apply</a> |
 | **IXL Learning** | [Software Engineer, New Grad](https://jobseveryhour.com/job/software-engineer-new-grad-ixl-learning/) | San Mateo, CA | $110K - $135K | Oct 7 | <a href="https://www.ixl.com/company/jobs?gh_jid=8862043002" rel="nofollow">Apply</a> |
 | **Belay Technologies** | [Junior JavaScript Developer](https://jobseveryhour.com/job/junior-javascript-developer-belay-technologies/) | Fort Meade, MD | $70K - $190K | Oct 7 | <a href="https://belaytechnologies.applytojob.com/apply/nCcHbYR6PK/Junior-JavaScript-Developer" rel="nofollow">Apply</a> |
 | **Affirm** | [Software Engineer, Early Career (SF)](https://jobseveryhour.com/job/software-engineer-early-career-sf-affirm/) | San Francisco, California, United States | $61 an hour | Oct 6 | <a href="https://job-boards.greenhouse.io/affirm/jobs/8010617003" rel="nofollow">Apply</a> |
@@ -294,7 +294,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Garner Health** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-garner-health/) | New York City, New York | $165K | Sep 4 | <a href="https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004" rel="nofollow">Apply</a> |
 | **DoorDash USA** | [Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US](https://jobseveryhour.com/job/software-engineer-i-entry-level-graduation-date-fall-2026-su-doordash-usa/) | Los Angeles, CA; New York, NY; San Francisco, CA; Sunnyvale, CA; Seattle, WA | $107K - $158K | Sep 4 | <a href="https://job-boards.greenhouse.io/doordashusa/jobs/8163709" rel="nofollow">Apply</a> |
 | **General Dynamics Mission Systems** | [Entry Level Software Engineer](https://jobseveryhour.com/job/entry-level-software-engineer-general-dynamics-mission-systems/) | Scottsdale, AZ, US | $86K | Sep 4 | <a href="https://careers-gdms.icims.com/jobs/74823/entry-level-software-engineer/job" rel="nofollow">Apply</a> |
-| **Accenture Federal Services** | [Associate Software Engineer-Hire-to-Train Program (Pega)](https://jobseveryhour.com/job/associate-software-engineer-hire-to-train-program-pega-accenture-federal-services-2/) | Washington, DC | $64K - $124K | Sep 3 | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4711147006?gh_jid=4711147006" rel="nofollow">Apply</a> |
 | **Edgehog Trading** | [Graduate Software Engineer](https://jobseveryhour.com/job/graduate-software-engineer-edgehog-trading/) | Chicago, IL | $140K | Sep 2 | <a href="https://ats.rippling.com/edgehog-trading/jobs/0d6b0e5c-be84-4324-8ee3-b875504e01d8" rel="nofollow">Apply</a> |
 | **Anduril Industries** | [2027 Early Career Flight Software Engineer](https://jobseveryhour.com/job/2027-early-career-flight-software-engineer-anduril-industries/) | Costa Mesa, California, United States | $112K - $149K | Sep 2 | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007" rel="nofollow">Apply</a> |
 | **Securiport** | [Jr Biometrics Software Engineer / SES](https://jobseveryhour.com/job/jr-biometrics-software-engineer-ses-securiport/) | Reston, Virginia, United States | $80K - $110K | Sep 2 | <a href="https://securiport1.bamboohr.com/careers/295" rel="nofollow">Apply</a> |
