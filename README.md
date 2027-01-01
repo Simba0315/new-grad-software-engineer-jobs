@@ -2,7 +2,7 @@
 
 Junior, entry-level and new grad software engineer jobs at companies hiring now. Internships are in a separate list.
 
-**678 open · 584 of the newest below · updated January 1, 2027**
+**679 open · 585 of the newest below · updated January 1, 2027**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/categories/software-development/entry-level/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -17,7 +17,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | [Embedded, firmware and hardware: United States](#embedded-firmware-and-hardware-united-states) | 20 |
 | [Cloud, DevOps and security: United States](#cloud-devops-and-security-united-states) | 21 |
 | [Web and mobile: United States](#web-and-mobile-united-states) | 25 |
-| [Software engineering: United States](#software-engineering-united-states) | 221 |
+| [Software engineering: United States](#software-engineering-united-states) | 222 |
 | [Canada](#canada) | 21 |
 | [United Kingdom](#united-kingdom) | 39 |
 | [Europe](#europe) | 79 |
@@ -152,6 +152,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Immersion Consulting** | [ANALYST (Jr Software Engineer)](https://jobseveryhour.com/job/analyst-jr-software-engineer-immersion-consulting/) | Annapolis, MD, USA | — | Dec 16 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154" rel="nofollow">Apply</a> |
 | **Decision Technologies** | [Junior Quality Assurance Analyst](https://jobseveryhour.com/job/junior-quality-assurance-analyst-decision-technologies/) | Austin, TX | $70K - $80K | Dec 16 | <a href="https://ats.rippling.com/decision-technologies-inc/jobs/de57b3f5-93fc-47e4-b1b0-b3fdf975e519" rel="nofollow">Apply</a> |
 | **Replimune** | [Associate II, QA Operations](https://jobseveryhour.com/job/associate-ii-qa-operations-replimune/) | Framingham, MA | $82K - $106K | Dec 16 | <a href="https://jobs.ashbyhq.com/replimune/1f078ab8-1cc6-4215-8e4d-96e10fec9696" rel="nofollow">Apply</a> |
+| **Foxconn Industrial Internet** | [Jr. Product Engineer - NPI Manufacturing](https://jobseveryhour.com/job/product-engineer-i-pe-i-npi-manufacturing-foxconn-industrial-internet-fii/) | Sunnyvale, CA | $75K - $85K | Dec 16 | <a href="https://foxconnassemblyllc.applytojob.com/apply/B8QuCLMuMN/Jr-Product-Engineer-NPI-Manufacturing" rel="nofollow">Apply</a> |
 | **Boeing** | [Associate Support Integration Specialist](https://jobseveryhour.com/job/associate-support-integration-specialist-boeing/) | Fort Walton Beach, Florida, United States | $76K - $104K | Dec 16 | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Fort-Walton-Beach-FL/Associate-Support-Integration-Specialist_JR2026529578" rel="nofollow">Apply</a> |
 | **Shield AI** | [Junior 3D Graphics Software Engineer - KS](https://jobseveryhour.com/job/junior-3d-graphics-software-engineer-ks-shield-ai/) | Overland Park, KS, US | $109K - $151K | Dec 15 | <a href="https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a" rel="nofollow">Apply</a> |
 | **Roblox** | [(2027) Engine Software Engineer, Early Career](https://jobseveryhour.com/job/2027-engine-software-engineer-early-career-roblox/) | San Mateo, CA, United States | $153K | Dec 15 | <a href="https://careers.roblox.com/jobs/8435831?gh_jid=8435831" rel="nofollow">Apply</a> |
